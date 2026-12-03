@@ -12,7 +12,7 @@ Pour les petits projets : 150 $ l'heure, facturé par tranches de 30 minutes. Vo
 
 ## Projets sur mesure {#sur-mesure}
 
-Pour les projets plus grands : un diagnostic, un plan, puis l'implantation. Le prix est établi par projet, après la découverte gratuite. Votre projet [pourrait être admissible à des subventions](/subventions).
+Pour les projets plus grands : un diagnostic, un plan, puis l'implantation. Le prix est établi par projet, par étape, après la découverte gratuite. Votre projet [pourrait être admissible à des subventions](/subventions).
 
 ## IA en sécurité {#ia}
 
@@ -37,27 +37,16 @@ Deux façons de procéder :
 
 ## Questions fréquentes {#faq}
 
-### Mon projet est-il trop petit? {#faq-petit}
-
-Non. Les petits projets se font à la carte, à 150 $ l'heure.
 
 ### À qui appartient le code? {#faq-code}
 
 Le code et les droits sur celui-ci vous sont transférés au paiement.
 
-### À la carte ou sur soumission? {#faq-carte-ou-soumission}
-
-À la carte pour les projets de moins d'une journée. Sur mesure, avec un prix établi après la découverte gratuite, pour un diagnostic, un plan et une implantation.
-
-### L'IA et mes données? {#faq-ia}
-
-Je protège vos données contre la perte et contre les accès non autorisés, et celles de vos clients contre les fuites.
-
 ### Êtes-vous neutre? {#faq-neutre}
 
 Je ne reçois aucune commission des fournisseurs de logiciels.
 
-Je développe aussi la plateforme [Catena](https://catena.run), qui simplifie le déploiement et la maintenance d'applications auto-hébergées. L'auto-hébergement est cependant une option plus complexe que d'autres et n'est pas destinée à tous les types de clients.
+Je développe aussi la plateforme [Catena](https://catena.run), qui simplifie le déploiement et la maintenance d'applications auto-hébergées.
 
 ### Travaillez-vous sur place ou à distance? {#faq-lieu}
 
