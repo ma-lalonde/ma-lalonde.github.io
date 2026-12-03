@@ -12,7 +12,7 @@ For small projects: $150 an hour, billed in 30-minute increments. You pay for wh
 
 ## Custom projects {#custom}
 
-For larger projects: a diagnostic, a plan, then the implementation. The price is set per project, after the free discovery. Your project [may qualify for grants](/en/grants).
+For larger projects: a diagnostic, a plan, then the implementation. The price is set per project, per stage, after the free discovery. Your project [may qualify for grants](/en/grants).
 
 ## AI, safely {#ai}
 
@@ -36,27 +36,15 @@ Two ways to go:
 
 ## Frequently asked questions {#faq}
 
-### Is my project too small? {#faq-small}
-
-No. Small projects are done pay as you go, at $150 an hour.
-
 ### Who owns the code? {#faq-code}
 
 The code and the rights to it are transferred to you on payment.
-
-### Pay as you go or a quote? {#faq-quote}
-
-Pay as you go for projects under a day. Custom, with a price set after the free discovery, for a diagnostic, a plan and an implementation.
-
-### What about AI and my data? {#faq-ai}
-
-I protect your data from loss and from unauthorized access, and your customers' data from leaking.
 
 ### Are you neutral? {#faq-neutral}
 
 I receive no commission from software vendors.
 
-I also develop the [Catena](https://catena.run) platform, which simplifies deploying and maintaining self-hosted applications. Self-hosting is, however, a more complex option than others and is not meant for every type of client.
+I also develop the [Catena](https://catena.run) platform, which simplifies deploying and maintaining self-hosted applications.
 
 ### Do you work on site or remotely? {#faq-location}
 
