@@ -1,0 +1,60 @@
+---
+import { Icon } from 'astro-icon/components';
+
+import PageLayout from '~/layouts/PageLayout.astro';
+import PageHeader from '~/components/widgets/PageHeader.astro';
+import Features2 from '~/components/widgets/Features2.astro';
+import FAQs from '~/components/widgets/FAQs.astro';
+import Headline from '~/components/ui/Headline.astro';
+import WidgetWrapper from '~/components/ui/WidgetWrapper.astro';
+
+import { getStrings, type Lang } from '~/i18n';
+import { localePath } from '~/i18n/locale-map';
+import { toHtml } from '~/utils/utils';
+
+export interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const { offers } = getStrings(lang);
+
+const cards = offers.offers.map(({ id, icon, title, paragraphs, ...rest }) => ({
+  id,
+  icon,
+  title,
+  description: toHtml(paragraphs, 'list' in rest ? rest.list : undefined),
+}));
+const questions = offers.faq.items.map(({ id, title, paragraphs }) => ({ id, title, description: toHtml(paragraphs) }));
+---
+
+<PageLayout
+  metadata={{ title: offers.title, description: offers.description, path: localePath(lang, '/offres') }}
+  lang={lang}
+>
+  <PageHeader title={offers.title} lead={[offers.intro]} containerClass="max-w-6xl" />
+
+  <Features2 items={cards} columns={2} containerClass="max-w-6xl" />
+
+  <WidgetWrapper containerClass="max-w-6xl pt-0 md:pt-0">
+    <div class="rounded-3xl border border-border bg-surface p-7 shadow-card md:p-12">
+      <Headline
+        id={offers.examples.id}
+        title={offers.examples.title}
+        classes={{ container: 'max-w-none text-left mb-8 md:mb-8', title: 'text-2xl md:text-3xl' }}
+      />
+      <ul class="grid gap-x-10 gap-y-5 md:grid-cols-2">
+        {
+          offers.examples.items.map((item) => (
+            <li class="flex gap-3">
+              <Icon name="tabler:circle-check" class="mt-0.5 h-6 w-6 shrink-0 text-link" aria-hidden="true" />
+              <span class="leading-relaxed">{item}</span>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </WidgetWrapper>
+
+  <FAQs id={offers.faq.id} title={offers.faq.title} items={questions} />
+</PageLayout>

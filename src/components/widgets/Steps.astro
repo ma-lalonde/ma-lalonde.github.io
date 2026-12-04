@@ -1,0 +1,42 @@
+---
+import { Icon } from 'astro-icon/components';
+import Headline from '~/components/ui/Headline.astro';
+import WidgetWrapper from '~/components/ui/WidgetWrapper.astro';
+import type { Item } from '~/types';
+
+// Ordered steps: a vertical timeline on small screens, one row with connectors from `lg`.
+
+export interface Props {
+  /** Id of the title, for `#id` links. */
+  id?: string;
+  title: string;
+  items: Array<Item>;
+}
+
+const { id, title, items } = Astro.props;
+---
+
+<WidgetWrapper containerClass="max-w-6xl" bandClass="border-y border-border bg-surface/60">
+  <Headline id={id} title={title} />
+  <ol class="grid gap-8 lg:grid-cols-5 lg:gap-6">
+    {
+      items.map(({ title: itemTitle, description, icon }, index) => (
+        <li class="relative flex gap-5 lg:flex-col lg:gap-0 lg:text-center">
+          {index < items.length - 1 && (
+            <span
+              class="absolute left-6 top-14 -bottom-6 w-px bg-border lg:left-[calc(50%+2rem)] lg:right-[calc(-50%+0.5rem)] lg:top-6 lg:bottom-auto lg:h-px lg:w-auto"
+              aria-hidden="true"
+            />
+          )}
+          <span class="relative flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-primary/30 bg-surface text-link shadow-card lg:mx-auto">
+            {icon && <Icon name={icon} class="h-6 w-6" aria-hidden="true" />}
+          </span>
+          <div class="pt-2 lg:pt-0 lg:mt-5">
+            <h3 class="font-heading font-semibold text-heading">{itemTitle}</h3>
+            {description && <p class="mt-1.5 text-sm leading-relaxed text-muted">{description}</p>}
+          </div>
+        </li>
+      ))
+    }
+  </ol>
+</WidgetWrapper>

@@ -1,0 +1,31 @@
+---
+import { getEntry, render } from 'astro:content';
+
+import PageLayout from '~/layouts/PageLayout.astro';
+import PageHeader from '~/components/widgets/PageHeader.astro';
+import EmailLink from '~/components/EmailLink.astro';
+
+import type { Lang } from '~/i18n';
+import { localePath } from '~/i18n/locale-map';
+
+export interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const path = localePath(lang, '/confidentialite');
+const id = `${lang}/${path.split('/').pop()}`;
+const entry = await getEntry('pages', id);
+if (!entry) throw new Error(`Missing page content: src/content/pages/${id}.mdx`);
+const { Content } = await render(entry);
+const { title, description } = entry.data;
+---
+
+<PageLayout metadata={{ title, description, path }} lang={lang}>
+  <PageHeader title={title} />
+  <div
+    class="mx-auto max-w-4xl px-4 py-12 sm:px-6 md:py-16 prose prose-lg prose-headings:font-heading prose-headings:tracking-tight prose-a:text-link prose-table:block prose-table:overflow-x-auto prose-table:text-base"
+  >
+    <Content components={{ EmailLink }} />
+  </div>
+</PageLayout>

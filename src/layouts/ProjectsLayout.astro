@@ -1,0 +1,65 @@
+---
+import PageLayout from '~/layouts/PageLayout.astro';
+import PageHeader from '~/components/widgets/PageHeader.astro';
+
+import { getStrings, type Lang } from '~/i18n';
+import type { MetaData } from '~/types';
+import { getProjectLinks } from '~/utils/projects';
+
+// The projects page and every project page: a title band, then the project navigation (a sidebar from `lg`, a row
+// of links above the content on smaller screens) beside the page content.
+
+export interface Props {
+  metadata: MetaData & { title: string; path: string };
+  lang: Lang;
+  lead?: Array<string>;
+}
+
+const { metadata, lang, lead } = Astro.props;
+const { projects } = getStrings(lang);
+const indexHref = lang === 'fr' ? '/projets/' : '/en/projects/';
+const links = await getProjectLinks(lang);
+const isIndex = metadata.path === indexHref;
+---
+
+<PageLayout metadata={metadata} lang={lang}>
+  <PageHeader
+    title={metadata.title}
+    eyebrow={isIndex ? undefined : { text: projects.title, href: indexHref }}
+    lead={lead}
+    containerClass="max-w-7xl lg:pl-[calc(15rem+3rem+1.5rem)]"
+  />
+  <div class="mx-auto max-w-7xl px-4 py-10 sm:px-6 md:py-14 lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-12">
+    <nav aria-label={projects.title} class="mb-10 lg:mb-0">
+      <div class="lg:sticky lg:top-24">
+        <p class="mb-3 hidden text-xs font-semibold tracking-widest text-muted uppercase lg:block">{projects.title}</p>
+        <ul class="-mx-4 flex gap-2 overflow-x-auto px-4 pb-2 lg:mx-0 lg:flex-col lg:gap-1 lg:overflow-visible lg:p-0">
+          {
+            links.map(({ title, href }) => {
+              const current = href === metadata.path;
+              return (
+                <li class="shrink-0">
+                  <a
+                    href={href}
+                    aria-current={current ? 'page' : undefined}
+                    class:list={[
+                      'block whitespace-nowrap rounded-full border px-4 py-2 text-sm transition lg:whitespace-normal lg:rounded-lg lg:border-0 lg:border-l-2 lg:px-3',
+                      current
+                        ? 'border-primary bg-badge font-semibold text-badge-foreground lg:bg-transparent lg:text-link'
+                        : 'border-border bg-surface text-default hover:text-link lg:border-transparent lg:bg-transparent',
+                    ]}
+                  >
+                    {title}
+                  </a>
+                </li>
+              );
+            })
+          }
+        </ul>
+      </div>
+    </nav>
+    <div class="min-w-0">
+      <slot />
+    </div>
+  </div>
+</PageLayout>

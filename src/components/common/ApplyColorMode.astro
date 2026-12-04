@@ -1,0 +1,30 @@
+---
+import { UI } from 'astrowind:config';
+---
+
+<script is:inline define:vars={{ defaultTheme: UI.theme || 'system' }}>
+  // Single source of truth for *applying* the color theme.
+  //
+  // This runs inline in the <head> so the `.dark` class is set before first
+  // paint (anti-FOUC: it must not be deferred or bundled). Toggling the theme is
+  // owned by the <aw-theme-toggle> custom element (see ToggleTheme.astro), which
+  // keeps the choice in localStorage.
+  function applyTheme(theme) {
+    document.documentElement.classList[theme === 'dark' ? 'add' : 'remove']('dark');
+  }
+
+  function resolveTheme() {
+    if ((defaultTheme && defaultTheme.endsWith(':only')) || (!localStorage.theme && defaultTheme !== 'system')) {
+      return defaultTheme.replace(':only', '');
+    }
+    if (
+      localStorage.theme === 'dark' ||
+      (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)
+    ) {
+      return 'dark';
+    }
+    return 'light';
+  }
+
+  applyTheme(resolveTheme());
+</script>

@@ -1,0 +1,22 @@
+---
+// The address is put together in the browser, so the page's HTML never holds
+// it whole for address harvesters to find. Nothing shows until the script runs.
+
+export interface Props {
+  user: string;
+  domain: string;
+}
+
+const { user, domain } = Astro.props;
+---
+
+<a data-email-user={user} data-email-domain={domain} hidden></a>
+
+<script>
+  document.querySelectorAll<HTMLAnchorElement>('a[data-email-user]').forEach((link) => {
+    const address = `${link.dataset.emailUser}@${link.dataset.emailDomain}`;
+    link.href = `mailto:${address}`;
+    link.textContent = address;
+    link.hidden = false;
+  });
+</script>

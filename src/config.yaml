@@ -1,0 +1,13 @@
+site:
+  name: Marc-Antoine Lalonde
+  site: 'https://ma-lalonde.dev'
+  base: '/'
+
+# Page titles; each page's description is in src/i18n/<lang>.ts or its Markdown frontmatter.
+metadata:
+  title:
+    default: Marc-Antoine Lalonde
+    template: '%s | Marc-Antoine Lalonde'
+
+ui:
+  theme: 'system' # Values: "system" | "light" | "dark" | "light:only" | "dark:only"

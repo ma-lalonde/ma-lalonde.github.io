@@ -1,0 +1,48 @@
+---
+import WidgetWrapper from '~/components/ui/WidgetWrapper.astro';
+import Button from '~/components/ui/Button.astro';
+import type { CallToAction } from '~/types';
+
+// Closing band: a lead sentence (HTML), one button and a short note under it. A brand blue band with a page-coloured
+// button in the light theme (a primary button would not stand out on it), a card with the primary button in the dark
+// theme.
+
+export interface Props {
+  text?: string;
+  action: CallToAction;
+  note?: string;
+}
+
+const { text, action, note } = Astro.props;
+---
+
+<WidgetWrapper containerClass="max-w-5xl">
+  <div
+    class="relative overflow-hidden rounded-3xl bg-primary px-6 py-12 text-center md:px-12 md:py-16 dark:border dark:border-border dark:bg-surface"
+  >
+    <div
+      class="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-surface/15 blur-3xl dark:bg-primary/40"
+      aria-hidden="true"
+    >
+    </div>
+    <div class="relative">
+      {
+        text && (
+          <p
+            class="mx-auto max-w-2xl text-xl font-medium leading-relaxed text-on-primary md:text-2xl dark:text-heading [&_a]:underline [&_a]:decoration-1 [&_a]:underline-offset-4 [&_a:hover]:decoration-2"
+            set:html={text}
+          />
+        )
+      }
+      <div class="mt-8 flex justify-center">
+        <Button
+          variant="primary"
+          icon="tabler:arrow-right"
+          {...action}
+          class="border-page bg-page px-8 py-3.5 text-base text-primary hover:border-surface hover:bg-surface focus-visible:outline-on-primary dark:border-btn-primary-border dark:bg-btn-primary dark:text-btn-primary-text dark:hover:bg-btn-primary-hover dark:focus-visible:outline-ring"
+        />
+      </div>
+      {note && <p class="mt-4 text-sm text-on-primary/85 dark:text-muted">{note}</p>}
+    </div>
+  </div>
+</WidgetWrapper>

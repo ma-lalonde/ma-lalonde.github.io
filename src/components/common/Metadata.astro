@@ -1,0 +1,41 @@
+---
+import { SITE, METADATA } from 'astrowind:config';
+
+import { getStrings, type Lang } from '~/i18n';
+import { pairOf } from '~/i18n/locale-map';
+import type { MetaData } from '~/types';
+
+interface Props extends MetaData {
+  lang: Lang;
+}
+
+const { title, ignoreTitleTemplate = false, description, path, noindex = false, lang } = Astro.props;
+const strings = getStrings(lang);
+
+const url = (p: string) => new URL(p, SITE.site).toString();
+
+const pageTitle = title ?? METADATA.title?.default ?? SITE.name;
+const fullTitle = ignoreTitleTemplate ? pageTitle : (METADATA.title?.template ?? '%s').replace('%s', pageTitle);
+const pageDescription = description ?? strings.description;
+const pair = path ? pairOf(path) : {};
+const image = url('/images/profile.jpg');
+---
+
+<title>{fullTitle}</title>
+<meta name="description" content={pageDescription} />
+{noindex && <meta name="robots" content="noindex" />}
+{path && <link rel="canonical" href={url(path)} />}
+{pair.fr && <link rel="alternate" hreflang="fr-CA" href={url(pair.fr)} />}
+{pair.en && <link rel="alternate" hreflang="en" href={url(pair.en)} />}
+{pair.fr && <link rel="alternate" hreflang="x-default" href={url(pair.fr)} />}
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content={SITE.name} />
+<meta property="og:title" content={pageTitle} />
+<meta property="og:description" content={pageDescription} />
+<meta property="og:locale" content={strings.locale.ogLocale} />
+{path && <meta property="og:url" content={url(path)} />}
+<meta property="og:image" content={image} />
+<meta property="og:image:alt" content={SITE.name} />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content={image} />

@@ -1,0 +1,52 @@
+---
+import { Icon } from 'astro-icon/components';
+
+import PageLayout from '~/layouts/PageLayout.astro';
+import PageHeader from '~/components/widgets/PageHeader.astro';
+import WidgetWrapper from '~/components/ui/WidgetWrapper.astro';
+import Button from '~/components/ui/Button.astro';
+import EmailLink from '~/components/EmailLink.astro';
+
+import { getStrings, type Lang } from '~/i18n';
+import { localePath } from '~/i18n/locale-map';
+
+export interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const { contact } = getStrings(lang);
+const card =
+  'flex flex-col items-center rounded-3xl border border-border bg-surface p-8 text-center shadow-card md:p-12';
+const badge = 'mb-6 inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-badge text-badge-foreground';
+---
+
+<PageLayout
+  metadata={{ title: contact.title, description: contact.description, path: localePath(lang, '/contact') }}
+  lang={lang}
+>
+  <PageHeader title={contact.title} lead={[contact.intro]} containerClass="max-w-5xl" />
+  <WidgetWrapper containerClass="max-w-5xl">
+    <div class="grid gap-6 md:grid-cols-2">
+      <div class={card}>
+        <span class={badge}><Icon name="tabler:calendar-event" class="h-7 w-7" aria-hidden="true" /></span>
+        <Button
+          variant="primary"
+          href={contact.meeting.href}
+          text={contact.meeting.text}
+          icon="tabler:arrow-up-right"
+          class="px-8 py-3.5 text-base"
+        />
+      </div>
+      <div class={card}>
+        <span class={badge}><Icon name="tabler:mail" class="h-7 w-7" aria-hidden="true" /></span>
+        <h2 id={contact.write.id} class="scroll-mt-24 font-heading text-2xl font-semibold tracking-tight text-heading">
+          {contact.write.title}
+        </h2>
+        <p class="mt-3 text-lg text-muted text-links">
+          {contact.write.before}<EmailLink user="marc" domain="ma-lalonde.dev" />{contact.write.after}
+        </p>
+      </div>
+    </div>
+  </WidgetWrapper>
+</PageLayout>

@@ -1,0 +1,104 @@
+---
+// Font family is provided by Astro's native Fonts API (see `fonts` in
+// astro.config.ts and <Font /> in Layout.astro), exposed as `--font-inter`.
+// To switch typefaces, change the `fonts` entry and repoint `--aw-font-*` below.
+//
+// Palette: the cobalt of the profile photo's background (#133f9e, hue 221) as the brand blue, every blue tint
+// taken from that hue, on deep navy headings and a warm off-white page, with one amber accent kept to decoration.
+// The dark theme is neutral grey, almost black (page, then cards, then subtle panels, one step lighter each); blue is
+// kept to highlights (links, icons, badges, focus) in a light cobalt tint, and to the cobalt buttons.
+// Contrast ratios (WCAG):
+// - primary buttons, the same cobalt fill in both themes: white text 9.4:1; on hover 11.9:1 light (a darker step) and
+//   7.2:1 dark (a lighter step, #1d4fbf, so the button stays distinct from the near-black page);
+// - secondary buttons: text 15.5:1 light, 16.6:1 dark; border 3.4:1 light, 6.7:1 dark (off-white at 60%);
+// - body text: 11.5:1 light and 12.2:1 dark on the page, 12.4:1 and 11.2:1 on cards, 10.5:1 and 10.2:1 on subtle panels;
+// - headings: 15.5:1 light and 15.9:1 dark on the page, 16.8:1 and 14.6:1 on cards;
+// - muted text: 5.7:1 light and 7.3:1 dark on the page, 6.1:1 and 6.7:1 on cards, 5.2:1 and 6.1:1 on subtle panels;
+// - link text: 8.7:1 light and 9.8:1 dark on the page, 9.4:1 and 9.0:1 on cards, 8.0:1 and 8.2:1 on subtle panels;
+// - badges: 7.8:1 light and 7.9:1 dark; notices: at least 6.4:1 light and 8.8:1 dark;
+// - text on the selection colour: at least 8.9:1 light and 5.5:1 dark;
+// - focus ring: 8.7:1 light and 6.8:1 dark on the page, 9.4:1 and 6.3:1 on cards;
+// - closing band (light theme): white text 9.4:1 on primary, primary text 8.7:1 on its page-coloured button;
+// - control borders: at least 3.1:1 light and 3.4:1 dark; the accent: 3.4:1 light, 9.1:1 dark.
+---
+
+<style is:inline>
+  :root {
+    --aw-font-sans: var(--font-inter);
+    --aw-font-heading: var(--font-inter);
+
+    --aw-color-primary: #133f9e;
+    --aw-color-on-primary: #ffffff;
+    --aw-color-link: #133f9e;
+    --aw-color-accent: #b7791f;
+
+    --aw-color-text-heading: #111c3a;
+    --aw-color-text-default: #2b3448;
+    --aw-color-text-muted: #5a6275;
+
+    --aw-color-bg-page: #f8f6f1;
+    --aw-color-surface: #ffffff;
+    --aw-color-subtle: #efece4;
+    --aw-color-border: #e2ddd2;
+    --aw-color-control: #7f8597;
+    --aw-color-focus: #133f9e;
+
+    --aw-color-btn-primary-bg: #133f9e;
+    --aw-color-btn-primary-text: #ffffff;
+    --aw-color-btn-primary-border: #133f9e;
+    --aw-color-btn-primary-hover-bg: #0e3180;
+    --aw-color-btn-secondary-bg: #ffffff;
+    --aw-color-btn-secondary-text: #111c3a;
+    --aw-color-btn-secondary-border: #7f8597;
+    --aw-color-btn-secondary-hover-border: #111c3a;
+
+    --aw-color-badge-bg: #e4eaf7;
+    --aw-color-badge-text: #133f9e;
+    --aw-color-success-bg: #e5f1e8;
+    --aw-color-success-ink: #24603a;
+    --aw-color-warning-bg: #faf0d9;
+    --aw-color-warning-ink: #6b4a00;
+
+    --aw-shadow-card: 0 1px 2px rgb(17 28 58 / 4%), 0 8px 24px -8px rgb(17 28 58 / 10%);
+
+    ::selection {
+      background-color: #cfdaf2;
+    }
+  }
+
+  .dark {
+    --aw-color-primary: #7c9fea;
+    --aw-color-link: #a8c0f2;
+    --aw-color-accent: #e0b25c;
+
+    --aw-color-text-heading: #f1f1f2;
+    --aw-color-text-default: #d4d5d8;
+    --aw-color-text-muted: #a3a5aa;
+
+    --aw-color-bg-page: #161718;
+    --aw-color-surface: #1e1f21;
+    --aw-color-subtle: #26272a;
+    --aw-color-border: #34363a;
+    --aw-color-control: #76797f;
+    --aw-color-focus: #7c9fea;
+
+    --aw-color-btn-primary-hover-bg: #1d4fbf;
+    --aw-color-btn-secondary-bg: transparent;
+    --aw-color-btn-secondary-text: #f8f6f1;
+    --aw-color-btn-secondary-border: rgb(248 246 241 / 60%);
+    --aw-color-btn-secondary-hover-border: #f8f6f1;
+
+    --aw-color-badge-bg: #1f3666;
+    --aw-color-badge-text: #c3d3f7;
+    --aw-color-success-bg: #16291d;
+    --aw-color-success-ink: #a9d8b6;
+    --aw-color-warning-bg: #33290f;
+    --aw-color-warning-ink: #efcf86;
+
+    --aw-shadow-card: 0 1px 2px rgb(0 0 0 / 30%), 0 8px 24px -8px rgb(0 0 0 / 45%);
+
+    ::selection {
+      background-color: #2c4d96;
+    }
+  }
+</style>

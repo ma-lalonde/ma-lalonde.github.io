@@ -1,0 +1,23 @@
+---
+import Layout from '~/layouts/Layout.astro';
+import Header from '~/components/widgets/Header.astro';
+import Footer from '~/components/widgets/Footer.astro';
+
+import type { Lang } from '~/i18n';
+import type { MetaData } from '~/types';
+
+export interface Props {
+  metadata: MetaData;
+  lang: Lang;
+}
+
+const { metadata, lang } = Astro.props;
+---
+
+<Layout metadata={metadata} lang={lang}>
+  <Header lang={lang} path={metadata.path} />
+  <main id="main" class="flex-1">
+    <slot />
+  </main>
+  <Footer lang={lang} />
+</Layout>

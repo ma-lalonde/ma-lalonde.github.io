@@ -1,0 +1,8 @@
+dist
+node_modules
+.changeset
+# Page text, and the grant data and selector in their own style, stay exactly as written.
+src/content
+src/data/grants
+src/components/GrantSelector.vue
+templates
