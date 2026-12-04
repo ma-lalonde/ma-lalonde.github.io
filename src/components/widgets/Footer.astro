@@ -1,0 +1,45 @@
+---
+import { SITE } from 'astrowind:config';
+
+import { getStrings, type Lang } from '~/i18n';
+
+export interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const { nav, footer, home, ui } = getStrings(lang);
+const links = [...nav.links, nav.contact];
+const linkClass =
+  'text-muted hover:text-heading hover:underline underline-offset-2 transition duration-150 ease-in-out';
+---
+
+<footer class="relative border-t border-border bg-surface/60">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10 md:py-14">
+    <div class="flex flex-col gap-8 md:flex-row md:items-start md:justify-between">
+      <div>
+        <a class="inline-block font-semibold text-lg text-heading" href={links[0].href}>{SITE.name}</a>
+        <p class="mt-1 text-sm text-muted">{home.role}</p>
+      </div>
+      <nav aria-label={ui.footerNav}>
+        <ul class="flex flex-wrap gap-x-6 gap-y-2 text-sm">
+          {
+            links.map(({ text, href }) => (
+              <li>
+                <a class={linkClass} href={href}>
+                  {text}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+    </div>
+    <div
+      class="mt-8 pt-6 border-t border-border flex flex-col gap-2 text-sm text-muted sm:flex-row sm:items-center sm:justify-between"
+    >
+      <p>&copy; {new Date().getFullYear()} {SITE.name}</p>
+      <a class={linkClass} href={footer.privacy.href}>{footer.privacy.text}</a>
+    </div>
+  </div>
+</footer>

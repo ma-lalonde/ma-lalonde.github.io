@@ -1,15 +1,16 @@
+---
+title: '<Nom du client>'
+---
+
 <!--
 Gabarit d'étude de cas client.
-Copier vers docs/projets/<slug>.md (et docs/en/projects/<slug>.md), puis
-ajouter la page aux barres latérales de docs/.vitepress/config.ts et à
-docs/.vitepress/theme/locale-map.ts.
+Copier vers src/content/projects/fr/<slug>.md (et src/content/projects/en/<slug>.md), sans ce commentaire, puis
+ajouter la page à src/data/projects.ts (ordre, image ou icône) et à src/i18n/locale-map.ts (frToEn).
 Avant de publier :
 - permission écrite du client pour son nom, la citation et les chiffres;
 - chaque chiffre vient du client ou d'une mesure, avant et après;
 - écrire pour un propriétaire de PME : le problème d'affaires d'abord, la technique en dernier.
 -->
-
-# <Nom du client>
 
 ## Résumé
 

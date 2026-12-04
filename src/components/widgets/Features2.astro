@@ -1,0 +1,41 @@
+---
+import { Icon } from 'astro-icon/components';
+import WidgetWrapper from '~/components/ui/WidgetWrapper.astro';
+import { getColumnsClass } from '~/utils/utils';
+import type { Item } from '~/types';
+
+// Icon cards. A card's `id` goes on its heading, so `#id` links land on it; its description is HTML.
+
+export interface Props {
+  items: Array<Item>;
+  columns?: number;
+  containerClass?: string;
+}
+
+const { items, columns = 2, containerClass = '' } = Astro.props;
+---
+
+<WidgetWrapper containerClass={containerClass}>
+  <div class:list={['grid gap-5 md:gap-6', getColumnsClass(columns)]}>
+    {
+      items.map(({ id, title, description, icon }) => (
+        <div class="flex flex-col rounded-2xl border border-border bg-surface p-7 shadow-card md:p-8">
+          {icon && (
+            <span class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-badge text-badge-foreground">
+              <Icon name={icon} class="h-6 w-6" aria-hidden="true" />
+            </span>
+          )}
+          <h2 id={id} class="scroll-mt-24 font-heading text-xl font-semibold tracking-tight text-heading">
+            {title}
+          </h2>
+          {description && (
+            <div
+              class="mt-3 text-muted leading-relaxed text-links [&_p+p]:mt-3 [&_strong]:text-heading [&_ul]:mt-3 [&_ul]:list-disc [&_ul]:space-y-2 [&_ul]:pl-5 [&_li]:marker:text-control"
+              set:html={description}
+            />
+          )}
+        </div>
+      ))
+    }
+  </div>
+</WidgetWrapper>

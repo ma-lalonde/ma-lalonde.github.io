@@ -1,0 +1,47 @@
+---
+// Title band at the top of an inner page: the page's <h1> and its lead paragraphs (HTML).
+
+export interface Props {
+  title: string;
+  /** Small line above the title, such as the section a page belongs to. */
+  eyebrow?: { text: string; href: string };
+  lead?: Array<string>;
+  /** Width classes of the inner container, matched to the page content below so both start on the same line. */
+  containerClass?: string;
+}
+
+const { title, eyebrow, lead = [], containerClass = 'max-w-4xl' } = Astro.props;
+---
+
+<section class="relative overflow-hidden border-b border-border bg-surface/60 not-prose">
+  <div
+    class="pointer-events-none absolute -right-32 -top-40 h-96 w-96 rounded-full bg-primary/10 blur-3xl"
+    aria-hidden="true"
+  >
+  </div>
+  <div class:list={['relative mx-auto px-4 py-14 sm:px-6 md:py-20', containerClass]}>
+    {
+      eyebrow && (
+        <a href={eyebrow.href} class="text-sm font-semibold tracking-wide text-link hover:underline underline-offset-4">
+          {eyebrow.text}
+        </a>
+      )
+    }
+    <h1
+      class:list={[
+        'font-heading text-4xl font-bold leading-tight tracking-tight text-heading text-balance md:text-5xl',
+        { 'mt-3': eyebrow },
+      ]}
+    >
+      {title}
+    </h1>
+    {
+      lead.map((paragraph) => (
+        <p
+          class="mt-5 max-w-3xl text-lg leading-relaxed text-muted text-pretty text-links md:text-xl"
+          set:html={paragraph}
+        />
+      ))
+    }
+  </div>
+</section>

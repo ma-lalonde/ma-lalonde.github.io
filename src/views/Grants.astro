@@ -1,0 +1,37 @@
+---
+import PageLayout from '~/layouts/PageLayout.astro';
+import PageHeader from '~/components/widgets/PageHeader.astro';
+import GrantSelector from '~/components/GrantSelector.vue';
+
+import { getStrings, type Lang } from '~/i18n';
+import { localePath } from '~/i18n/locale-map';
+import { formatDate, oldestVerified } from '~/data/grants/programs';
+
+export interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const { grants } = getStrings(lang);
+const sectionTitle = 'scroll-mt-24 font-heading text-2xl font-bold tracking-tight text-heading md:text-3xl';
+const paragraph = 'mt-4 text-lg leading-relaxed text-default text-links';
+---
+
+<PageLayout
+  metadata={{ title: grants.title, description: grants.description, path: localePath(lang, '/subventions') }}
+  lang={lang}
+>
+  <PageHeader title={grants.title} lead={[grants.intro]} containerClass="max-w-5xl" />
+  <div class="mx-auto max-w-5xl px-4 py-14 sm:px-6 md:py-20">
+    <section>
+      <h2 id={grants.selector.id} class={sectionTitle}>{grants.selector.title}</h2>
+      {grants.selector.paragraphs.map((text) => <p class={paragraph} set:html={text} />)}
+      <GrantSelector lang={lang} client:load />
+    </section>
+    <section class="mt-16 rounded-3xl border border-border bg-surface p-7 shadow-card md:p-10">
+      <h2 id={grants.order.id} class={sectionTitle}>{grants.order.title}</h2>
+      {grants.order.paragraphs.map((text) => <p class={paragraph} set:html={text} />)}
+    </section>
+    <p class="mt-8 text-sm text-muted">{grants.verified} {formatDate(oldestVerified(), lang)}.</p>
+  </div>
+</PageLayout>

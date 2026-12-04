@@ -1,16 +1,23 @@
-# Logs
+# build output
+dist/
+.astro/
+
+# dependencies
+node_modules/
+
+# logs
 logs
 *.log
 npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-docs/.vitepress/cache
+# environment variables
+.env*
+*.env
+
+# package-lock.json is the tracked lockfile
+pnpm-lock.yaml
+yarn.lock
+
 *.local
 .claude
 .token-savior-cache.json

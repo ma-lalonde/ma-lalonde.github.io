@@ -1,0 +1,17 @@
+---
+import { getCollection } from 'astro:content';
+
+import Project from '~/views/Project.astro';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('projects', ({ id }) => id.startsWith('fr/'));
+  return entries.map((entry) => {
+    const slug = entry.id.slice('fr/'.length);
+    return { params: { slug }, props: { entry, path: `/projets/${slug}` } };
+  });
+}
+
+const { entry, path } = Astro.props;
+---
+
+<Project lang="fr" entry={entry} path={path} />

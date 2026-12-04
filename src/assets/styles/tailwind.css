@@ -1,0 +1,100 @@
+@import 'tailwindcss';
+
+@plugin "@tailwindcss/typography";
+
+@variant dark (&:where(.dark, .dark *));
+
+/* Colour tokens: the --aw-* variables of src/components/CustomStyles.astro, light and dark. */
+@theme {
+  --color-primary: var(--aw-color-primary);
+  --color-on-primary: var(--aw-color-on-primary);
+  --color-accent: var(--aw-color-accent);
+  --color-heading: var(--aw-color-text-heading);
+  --color-default: var(--aw-color-text-default);
+  --color-muted: var(--aw-color-text-muted);
+  --color-link: var(--aw-color-link);
+  --color-page: var(--aw-color-bg-page);
+  --color-surface: var(--aw-color-surface);
+  --color-subtle: var(--aw-color-subtle);
+  --color-border: var(--aw-color-border);
+  --color-control: var(--aw-color-control);
+  --color-ring: var(--aw-color-focus);
+  --color-badge: var(--aw-color-badge-bg);
+  --color-badge-foreground: var(--aw-color-badge-text);
+  --color-btn-primary: var(--aw-color-btn-primary-bg);
+  --color-btn-primary-text: var(--aw-color-btn-primary-text);
+  --color-btn-primary-border: var(--aw-color-btn-primary-border);
+  --color-btn-primary-hover: var(--aw-color-btn-primary-hover-bg);
+  --color-btn-secondary: var(--aw-color-btn-secondary-bg);
+  --color-btn-secondary-text: var(--aw-color-btn-secondary-text);
+  --color-btn-secondary-border: var(--aw-color-btn-secondary-border);
+  --color-btn-secondary-hover-border: var(--aw-color-btn-secondary-hover-border);
+
+  --shadow-card: var(--aw-shadow-card);
+
+  --font-sans:
+    var(--aw-font-sans, ui-sans-serif), ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+    'Segoe UI Symbol', 'Noto Color Emoji';
+  --font-heading: var(--aw-font-heading, ui-sans-serif), ui-sans-serif, system-ui, sans-serif;
+}
+
+@utility text-muted {
+  color: var(--aw-color-text-muted);
+}
+
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border font-medium text-center text-base leading-snug transition py-3 px-6 md:px-7 ease-in duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring cursor-pointer;
+}
+
+/* Button colours come from the --aw-color-btn-* tokens (light and dark) of src/components/CustomStyles.astro. */
+@utility btn-primary {
+  @apply btn font-semibold bg-btn-primary text-btn-primary-text border-btn-primary-border hover:bg-btn-primary-hover;
+}
+
+@utility btn-secondary {
+  @apply btn bg-btn-secondary text-btn-secondary-text border-btn-secondary-border hover:border-btn-secondary-hover-border;
+}
+
+/* Sticky header: solid page background on phones, translucent page background with blur on desktop. */
+#header.scroll > div:first-child {
+  @apply bg-page border-b border-border lg:backdrop-blur-md;
+}
+@media (width >= 64rem) {
+  #header.scroll > div:first-child {
+    background-color: color-mix(in srgb, var(--aw-color-bg-page) 85%, transparent);
+  }
+}
+
+#header.expanded nav {
+  position: fixed;
+  top: 70px;
+  left: 0;
+  right: 0;
+  bottom: 70px !important;
+  padding: 0 5px;
+}
+
+/* Current page in the header navigation (set in Header.astro). */
+#header nav .aw-link-active {
+  @apply text-link;
+}
+
+/* Inline links inside text set from strings (set:html). */
+.text-links a {
+  @apply text-link underline decoration-1 underline-offset-2 hover:decoration-2;
+}
+
+/* Typography plugin colours follow the theme tokens, so `prose` needs no `dark:prose-invert`. */
+.prose {
+  --tw-prose-body: var(--aw-color-text-default);
+  --tw-prose-headings: var(--aw-color-text-heading);
+  --tw-prose-links: var(--aw-color-link);
+  --tw-prose-bold: var(--aw-color-text-heading);
+  --tw-prose-counters: var(--aw-color-text-muted);
+  --tw-prose-bullets: var(--aw-color-control);
+  --tw-prose-hr: var(--aw-color-border);
+  --tw-prose-quotes: var(--aw-color-text-heading);
+  --tw-prose-code: var(--aw-color-text-heading);
+  --tw-prose-th-borders: var(--aw-color-border);
+  --tw-prose-td-borders: var(--aw-color-border);
+}

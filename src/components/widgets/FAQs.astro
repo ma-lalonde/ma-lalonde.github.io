@@ -1,0 +1,39 @@
+---
+import { Icon } from 'astro-icon/components';
+import Headline from '~/components/ui/Headline.astro';
+import WidgetWrapper from '~/components/ui/WidgetWrapper.astro';
+import type { Item } from '~/types';
+
+// Questions with their answers always shown, so a `#id` link lands on a visible answer. An item's `id` goes on its
+// question; its description is HTML.
+
+export interface Props {
+  /** Id of the title, for `#id` links. */
+  id?: string;
+  title?: string;
+  items: Array<Item>;
+}
+
+const { id, title, items } = Astro.props;
+---
+
+<WidgetWrapper containerClass="max-w-4xl">
+  <Headline id={id} title={title} />
+  <div class="divide-y divide-border rounded-2xl border border-border bg-surface shadow-card">
+    {
+      items.map(({ id: itemId, title: itemTitle, description }) => (
+        <div class="flex gap-4 p-6 md:p-8">
+          <Icon name="tabler:help-circle" class="mt-0.5 h-6 w-6 shrink-0 text-link" aria-hidden="true" />
+          <div>
+            <h3 id={itemId} class="scroll-mt-24 font-heading text-lg font-semibold text-heading md:text-xl">
+              {itemTitle}
+            </h3>
+            {description && (
+              <div class="mt-2 leading-relaxed text-muted text-links [&_p+p]:mt-3" set:html={description} />
+            )}
+          </div>
+        </div>
+      ))
+    }
+  </div>
+</WidgetWrapper>
