@@ -33,9 +33,8 @@ const fr = {
   home: {
     title: 'Marc-Antoine Lalonde | Services numériques pour PME',
     name: 'Marc-Antoine Lalonde, B. Ing.',
-    role: 'Intégrateur de systèmes',
+    role: 'Transformation numérique',
     keywords: [
-      'Transformation numérique',
       'Automatisation',
       'Instrumentation',
       'Sécurité des données',

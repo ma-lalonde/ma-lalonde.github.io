@@ -35,8 +35,8 @@ const en: Strings = {
   home: {
     title: 'Marc-Antoine Lalonde | Digital services for small businesses',
     name: 'Marc-Antoine Lalonde, B. Eng.',
-    role: 'Systems Integrator',
-    keywords: ['Digital transformation', 'Automation', 'Instrumentation', 'Data security', 'Digital sovereignty'],
+    role: 'Digital Transformation',
+    keywords: ['Automation', 'Instrumentation', 'Data security', 'Digital sovereignty'],
     actions: [
       { text: 'Tell me about your business', href: '/en/contact' },
       { text: 'See the offers', href: '/en/offers' },
