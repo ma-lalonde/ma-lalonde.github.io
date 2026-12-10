@@ -51,19 +51,19 @@ const fr = {
         icon: 'tabler:arrows-shuffle',
         title: 'Automatisez',
         description:
-          'Sortez du papier et des tableurs, branchez et synchronisez vos logiciels entre eux, éliminez le copier-coller et les étapes manuelles.',
+          'Économisez des heures en sortant du papier et des tableurs, en branchant et synchronisant vos logiciels entre eux et en éliminant le copier-coller et les étapes manuelles.',
       },
       {
         icon: 'tabler:adjustments-horizontal',
         title: 'Optimisez',
         description:
-          'Mesurez, instrumentez et ajustez vos procédés, du bureau à la ligne de production, pour éliminer les retards, améliorer les rendements et augmenter la qualité de vos services.',
+          'Éliminez les retards, améliorez les rendements et augmentez la qualité de vos services en mesurant, instrumentant et ajustant vos procédés, du bureau à la ligne de production.',
       },
       {
         icon: 'tabler:shield-lock',
         title: 'Sécurisez vos données',
         description:
-          "Protégez vos données et celles de vos clients, y compris quand vous utilisez l'IA, avec des méthodes de sauvegarde éprouvées, des procédures de gestion d'accès centralisées et une application rigoureuse de la Loi 25 et de la LPRDE.",
+          "Répondez à vos obligations légales et protégez vos données et celles de vos clients, y compris quand vous utilisez l'IA, avec des méthodes de sauvegarde éprouvées, des procédures de gestion d'accès centralisées et une application rigoureuse de la Loi 25 et de la LPRDE.",
       },
       {
         icon: 'tabler:server-2',
