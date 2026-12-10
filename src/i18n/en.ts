@@ -42,7 +42,7 @@ const en: Strings = {
       { text: 'See the offers', href: '/en/offers' },
     ],
     quote:
-      'Today, anyone can build and publish an app. But what about deployment, backups, updates, security? That is where an expert who can assess the different technologies against needs and threat models proves their worth.',
+      'Today, anyone can build and publish an app. But what about deployment, backups, updates, security? That is where an expert who can weight the pros and cons of different technologies against needs proves their worth.',
     features: [
       {
         icon: 'tabler:arrows-shuffle',
