@@ -48,19 +48,19 @@ const en: Strings = {
         icon: 'tabler:arrows-shuffle',
         title: 'Automate',
         description:
-          'Move off paper and spreadsheets, connect and sync your software, and eliminate copy-pasting and manual steps.',
+          'Save hours by moving off paper and spreadsheets, connecting and syncing your software, and eliminating copy-pasting and manual steps.',
       },
       {
         icon: 'tabler:adjustments-horizontal',
         title: 'Optimize',
         description:
-          'Measure, instrument and tune your processes, from the office to the production line, to eliminate delays, improve yields and raise the quality of your services.',
+          'Eliminate delays, improve yields and raise the quality of your services by measuring, instrumenting and tuning your processes, from the office to the production line.',
       },
       {
         icon: 'tabler:shield-lock',
         title: 'Secure your data',
         description:
-          "Protect your data and your customers' data, including when you use AI, with proven backup methods, centralized access management procedures and rigorous compliance with Quebec's Law 25 and PIPEDA.",
+          "Meet your legal obligations and protect your data and your customers' data, including when you use AI, with proven backup methods, centralized access management procedures and rigorous compliance with Quebec's Law 25 and PIPEDA.",
       },
       {
         icon: 'tabler:server-2',
