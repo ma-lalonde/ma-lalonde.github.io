@@ -33,9 +33,8 @@ const fr = {
   home: {
     title: 'Marc-Antoine Lalonde | Services numériques pour PME',
     name: 'Marc-Antoine Lalonde, B. Ing.',
-    role: 'Intégrateur de systèmes',
+    role: 'Transformation numérique',
     keywords: [
-      'Transformation numérique',
       'Automatisation',
       'Instrumentation',
       'Sécurité des données',
@@ -46,7 +45,7 @@ const fr = {
       { text: 'Voir les offres', href: '/offres' },
     ],
     quote:
-      "Aujourd'hui, n'importe qui peut créer et publier une application. Mais qu'en est-il du déploiement, des sauvegardes, des mises à jour, de la sécurité? C'est là qu'un expert capable d'évaluer les différentes technologies en fonction des besoins et modèles de menaces prouve sa valeur.",
+      "Aujourd'hui, n'importe qui peut créer et publier une application. Mais qu'en est-il du déploiement, des sauvegardes, des mises à jour, de la sécurité? C'est là qu'un expert capable de peser les pours et les contres des différentes technologies en fonction des besoins prouve sa valeur.",
     features: [
       {
         icon: 'tabler:arrows-shuffle',

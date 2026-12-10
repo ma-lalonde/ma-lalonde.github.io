@@ -35,14 +35,14 @@ const en: Strings = {
   home: {
     title: 'Marc-Antoine Lalonde | Digital services for small businesses',
     name: 'Marc-Antoine Lalonde, B. Eng.',
-    role: 'Systems Integrator',
-    keywords: ['Digital transformation', 'Automation', 'Instrumentation', 'Data security', 'Digital sovereignty'],
+    role: 'Digital Transformation',
+    keywords: ['Automation', 'Instrumentation', 'Data security', 'Digital sovereignty'],
     actions: [
       { text: 'Tell me about your business', href: '/en/contact' },
       { text: 'See the offers', href: '/en/offers' },
     ],
     quote:
-      'Today, anyone can build and publish an app. But what about deployment, backups, updates, security? That is where an expert who can assess the different technologies against needs and threat models proves their worth.',
+      'Today, anyone can build and publish an app. But what about deployment, backups, updates, security? That is where an expert who can weight the pros and cons of different technologies against needs proves their worth.',
     features: [
       {
         icon: 'tabler:arrows-shuffle',
