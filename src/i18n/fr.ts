@@ -7,7 +7,7 @@ const fr = {
     ogLocale: 'fr_CA',
   },
   description:
-    "Modernisation, automatisation et optimisation pour PME : du temps et de l'argent sauvés, plus de productivité et de rendement, des données sécurisées et souveraines.",
+    "J'aide les petits transformateurs alimentaires et manufacturiers à mesurer leur production, à automatiser ce qui en vaut la peine et à former leur équipe pour qu'elle s'en occupe elle-même.",
 
   ui: {
     skipToContent: 'Aller au contenu',
@@ -21,7 +21,7 @@ const fr = {
     links: [
       { text: 'Accueil', href: '/' },
       { text: 'Offres', href: '/offres' },
-      { text: 'Projets', href: '/projets/' },
+      { text: 'Articles', href: '/articles/' },
       { text: 'Subventions', href: '/subventions' },
     ],
     contact: { text: 'Contact', href: '/contact' },
@@ -31,98 +31,150 @@ const fr = {
   },
 
   home: {
-    title: 'Marc-Antoine Lalonde | Services numériques pour PME',
+    title: 'Marc-Antoine Lalonde | Mesure et automatisation pour petits manufacturiers',
     name: 'Marc-Antoine Lalonde, B. Ing.',
-    role: 'Transformation numérique',
-    keywords: [
-      'Automatisation',
-      'Instrumentation',
-      'Sécurité des données',
-      'Souveraineté numérique',
-    ],
+    headline: 'Mesurez votre production. Automatisez ce qui en vaut la peine.',
+    subtitle:
+      "J'accompagne les petits transformateurs alimentaires et manufacturiers, du diagnostic jusqu'à ce que votre équipe soit autonome.",
+    keywords: ['Mesure et instrumentation', 'Automatisation', 'Formation', 'Sécurité des données'],
     actions: [
-      { text: 'Parlez-moi de votre entreprise', href: '/contact' },
-      { text: 'Voir les offres', href: '/offres' },
+      { text: 'Parlez-moi de votre production', href: '/contact' },
+      { text: 'Voir des exemples de projets pilotes', href: '#projets-pilotes' },
     ],
-    quote:
-      "Aujourd'hui, n'importe qui peut créer et publier une application. Mais qu'en est-il du déploiement, des sauvegardes, des mises à jour, de la sécurité? C'est là qu'un expert capable de peser les pours et les contres des différentes technologies en fonction des besoins prouve sa valeur.",
-    features: [
-      {
-        icon: 'tabler:arrows-shuffle',
-        title: 'Automatisez',
-        description:
-          'Économisez des heures en sortant du papier et des tableurs, en branchant et synchronisant vos logiciels entre eux et en éliminant le copier-coller et les étapes manuelles.',
-      },
-      {
-        icon: 'tabler:adjustments-horizontal',
-        title: 'Optimisez',
-        description:
-          'Éliminez les retards, améliorez les rendements et augmentez la qualité de vos services en mesurant, instrumentant et ajustant vos procédés, du bureau à la ligne de production.',
-      },
-      {
-        icon: 'tabler:shield-lock',
-        title: 'Sécurisez vos données',
-        description:
-          "Répondez à vos obligations légales et protégez vos données et celles de vos clients, y compris quand vous utilisez l'IA, avec des méthodes de sauvegarde éprouvées, des procédures de gestion d'accès centralisées et une application rigoureuse de la Loi 25 et de la LPRDE.",
-      },
-      {
-        icon: 'tabler:server-2',
-        title: 'Auto-hébergez vos données et applications',
-        description:
-          "Réduisez votre dépendance et vos coûts grâce à des logiciels libres ou personnalisés selon vos besoins, hébergés sur l'infrastructure de votre choix.",
-      },
-    ],
+    situations: {
+      id: 'ca-vous-dit-quelque-chose',
+      title: 'Ça vous dit quelque chose?',
+      items: [
+        'Les feuilles de production et les bons de commande sont encore sur papier.',
+        "Les mêmes informations sont recopiées d'un fichier ou d'un logiciel à l'autre.",
+        "Une machine s'arrête souvent, sans qu'on sache vraiment pourquoi ni combien ça coûte.",
+        "L'inventaire déborde, ou il manque quelque chose au mauvais moment.",
+        "Les délais de production et de livraison s'allongent quand la demande monte.",
+        "Les réglages et les recettes sont dans la tête d'une seule personne.",
+      ],
+    },
+    proof: {
+      id: 'ce-que-j-ai-deja-fait',
+      title: "Ce que j'ai déjà fait",
+      items: [
+        {
+          icon: 'tabler:building-factory',
+          title: 'Ma propre fabrique de chocolat bean-to-bar',
+          description:
+            "J'ai fondé et fait rouler Chocolat Infini de 2024 à 2026. J'ai modifié chaque machine pour la piloter à distance, j'ai récupéré 3 à 5 heures par semaine sur la torréfaction et j'ai éliminé les lots mal tempérés. Chocolat Infini a remporté des médailles d'or au Craft Chocolat Challenge 2025.",
+        },
+        {
+          icon: 'tabler:plant-2',
+          title: 'Une serre de production',
+          description:
+            "Pour West Coast Fungi, j'ai conçu et déployé un système qui mesure, contrôle et surveille l'humidité et le CO2 d'une serre de champignons.",
+        },
+        {
+          icon: 'tabler:cpu',
+          title: 'Robotique et instrumentation',
+          description:
+            "Je construis des systèmes robotisés depuis 2015. J'ai conçu des drones autonomes, des cartes électroniques et des microprogrammes sur mesure, et j'ai travaillé sur un magnétomètre dont la lignée est en orbite.",
+        },
+      ],
+      more: 'Lire les articles',
+    },
     steps: {
       id: 'je-vous-accompagne-a-chacune-des-etapes',
-      title: 'Je vous accompagne à chacune des étapes',
+      title: "Du diagnostic jusqu'à une équipe autonome",
+      subtitle:
+        "Plusieurs firmes s'arrêtent au plan. Je reste jusqu'à ce que votre équipe fasse rouler le système elle-même, sans commission d'aucun fournisseur.",
       items: [
         {
           icon: 'tabler:message-circle',
           title: 'Découverte et rétroaction écrite',
           description:
-            'Gratuites. Parlez-moi de vos activités et de votre quotidien, et je vous indique avec quoi je peux vous aider.',
+            'La découverte et la rétroaction écrite sont gratuites. Parlez-moi de votre production et de votre quotidien, et je vous indique avec quoi je peux vous aider.',
         },
         {
           icon: 'tabler:zoom-check',
-          title: 'Faisabilité et diagnostic',
-          description: "Ce qui vaut la peine d'être fait, et ce que ça demande.",
+          title: 'Diagnostic et mesures',
+          description:
+            "Je mesure ce qui se passe vraiment avant de proposer quoi que ce soit. Ensuite, je vous dis ce qui vaut la peine d'être fait et ce que ça demande.",
         },
         {
           icon: 'tabler:clipboard-list',
           title: 'Plan',
-          description: 'Une spécification et un plan de test en langage clair.',
+          description: 'Je rédige une spécification et un plan de test en langage clair.',
         },
         {
           icon: 'tabler:tool',
           title: 'Implantation',
-          description: 'Étape par étape, testée par moi et approuvée par vous.',
+          description: "J'implante le système étape par étape. Je le teste et vous l'approuvez.",
+        },
+        {
+          icon: 'tabler:school',
+          title: 'Formation',
+          description:
+            'Votre équipe apprend à utiliser et à entretenir le système, et je lui fournis la documentation.',
         },
         {
           icon: 'tabler:lifebuoy',
-          title: 'Suivi et support',
-          description: 'Mises à jour, sauvegardes et correctifs.',
+          title: 'Autonomie et soutien',
+          description:
+            'Votre équipe prend le relais. Si vous le souhaitez, je fais les mises à jour, les sauvegardes et les correctifs.',
         },
       ],
     },
+    pilots: {
+      id: 'projets-pilotes',
+      title: 'Par où commencer? Un projet pilote',
+      subtitle:
+        'Un projet pilote est un petit projet à prix fixe qui porte sur une machine ou un procédé et qui donne un résultat mesurable. Voici quelques exemples.',
+      items: [
+        {
+          icon: 'tabler:chart-bar',
+          title: 'Où va le temps machine?',
+          description:
+            "Je branche une à trois machines pour savoir si elles sont en marche, en attente ou arrêtées, et l'opérateur note la raison de chaque arrêt. Après quelques semaines, je chiffre les trois plus grandes pertes de temps.",
+        },
+        {
+          icon: 'tabler:temperature',
+          title: 'Température et humidité sous surveillance',
+          description:
+            "Je mesure en continu la température et l'humidité de vos chambres froides, de vos réfrigérateurs et de vos salles de production. Vous recevez des alertes sur votre téléphone et des registres qu'un inspecteur peut lire.",
+        },
+        {
+          icon: 'tabler:file-text',
+          title: 'Un formulaire papier devenu numérique',
+          description:
+            "Vous remplissez sur tablette une feuille de lot, d'inspection ou de traçabilité, et vous pouvez la chercher et l'exporter.",
+        },
+        {
+          icon: 'tabler:shield-check',
+          title: 'Sauvegardes et sécurité vérifiées',
+          description:
+            'Je vérifie les appareils branchés, je sépare le réseau des machines de celui du bureau et je contrôle les accès à distance. Je restaure réellement une sauvegarde et je fais les trois correctifs les plus urgents.',
+        },
+      ],
+    },
+    recent: {
+      title: 'Articles récents',
+      all: 'Tous les articles',
+    },
     grants:
       'Vos projets <a href="/subventions">pourraient être admissibles à certaines subventions</a>; on en discutera!',
-    callToAction: { text: 'Parlez-moi de votre entreprise', href: '/contact' },
-    reply: 'Réponse en 48 h ouvrables.',
+    callToAction: { text: 'Parlez-moi de votre production', href: '/contact' },
+    reply: 'Je réponds en 48 h ouvrables.',
   },
 
   offers: {
     title: 'Offres',
     description:
-      "Offres de Marc-Antoine Lalonde pour PME : petits projets à la carte à 150 $/h, projets sur mesure, IA en sécurité, maintenance, exemples d'automatisations et questions fréquentes.",
+      "Marc-Antoine Lalonde propose aux PME des petits projets à la carte à 150 $/h, des projets sur mesure, de l'IA en sécurité et de la maintenance. Cette page donne des exemples d'automatisations et répond aux questions fréquentes.",
     intro:
-      'Tout commence par une rencontre découverte et une rétroaction écrite, gratuites. Ensuite, vous choisissez ce qui convient à la taille de votre projet.',
+      'Tout commence par une rencontre découverte et une rétroaction écrite. Les deux sont gratuites. Ensuite, vous choisissez ce qui convient à la taille de votre projet.',
     offers: [
       {
         id: 'a-la-carte',
         icon: 'tabler:clock-hour-4',
         title: 'À la carte',
         paragraphs: [
-          "Pour les petits projets : 150 $ l'heure, facturé par tranches de 30 minutes. Vous payez ce qui est fait, sans soumission.",
+          "Pour les petits projets, je facture 150 $ l'heure, par tranches de 30 minutes. Vous payez ce qui est fait, sans soumission.",
         ],
       },
       {
@@ -130,7 +182,7 @@ const fr = {
         icon: 'tabler:route',
         title: 'Projets sur mesure',
         paragraphs: [
-          'Pour les projets plus grands : un diagnostic, un plan, puis l\'implantation. Le prix est établi par projet, par étape, après la découverte gratuite. Votre projet <a href="/subventions">pourrait être admissible à des subventions</a>.',
+          'Pour les projets plus grands, je fais un diagnostic, un plan, puis l\'implantation. Le prix est établi pour chaque étape du projet, après la découverte gratuite. Votre projet <a href="/subventions">pourrait être admissible à des subventions</a>.',
         ],
       },
       {
@@ -138,17 +190,17 @@ const fr = {
         icon: 'tabler:sparkles',
         title: 'IA en sécurité',
         paragraphs: [
-          "Utiliser l'IA sans exposer votre entreprise. Je protège vos données contre la perte et contre les accès non autorisés, et les données de vos clients contre les fuites. Je bâtis aussi des applications complètes, avec leur banc de test, à l'aide de l'IA. <a href=\"https://catena.run\">Catena</a> en est l'exemple public.",
+          "Vous utilisez l'IA sans exposer votre entreprise. Je protège vos données contre la perte et contre les accès non autorisés, et les données de vos clients contre les fuites. Je bâtis aussi des applications complètes, avec leur banc de test, à l'aide de l'IA. <a href=\"https://catena.run\">Catena</a> en est l'exemple public.",
         ],
       },
       {
         id: 'maintenance',
         icon: 'tabler:refresh',
         title: 'Maintenance',
-        paragraphs: ['Deux façons de procéder :'],
+        paragraphs: ['Il y a deux façons de procéder :'],
         list: [
           "<strong>Un prix</strong> - Je vous livre le système, il roule chaque jour et c'est vous qui l'opérez.",
-          "<strong>Abonnement mensuel</strong> - Je le garde en marche, correctifs inclus. Payé d'avance pour 1 an, puis à la carte ou au mois.",
+          "<strong>Abonnement mensuel</strong> - Je le garde en marche et je fais les correctifs. Vous payez d'avance pour 1 an, puis à la carte ou au mois.",
         ],
       },
     ],
@@ -156,12 +208,12 @@ const fr = {
       id: 'exemples',
       title: "Exemples d'automatisations réalisées",
       items: [
-        "Entrée manuelle de données d'un document papier, d'un tableur ou d'un logiciel vers un autre logiciel",
-        'Instruments connectés et données collectées automatiquement et rassemblées dans un tableau de bord intuitif',
-        "Surveillance et contrôle automatique de climat ou d'une machine",
-        "Connexion de fichiers et de bases de données auparavant isolées en silo pour les rendre accessibles et augmenter la vitesse, la justesse et l'efficacité de procédés",
-        'Sauvegardes, mises à jour et déploiements automatiques et sécuritaires',
-        "Anonymisation de données, séparation des étapes et gestion des accès pour améliorer l'efficacité grâce à l'IA sans risquer la perte ou le vol de données.",
+        "Les données d'un document papier, d'un tableur ou d'un logiciel sont entrées automatiquement dans un autre logiciel.",
+        'Des instruments connectés collectent les données automatiquement et les rassemblent dans un tableau de bord intuitif.',
+        'Un système surveille et contrôle automatiquement le climat ou une machine.',
+        "Je connecte des fichiers et des bases de données auparavant isolés en silo pour les rendre accessibles et pour augmenter la vitesse, la justesse et l'efficacité des procédés.",
+        'Les sauvegardes, les mises à jour et les déploiements se font automatiquement et de façon sécuritaire.',
+        "J'anonymise les données, je sépare les étapes et je gère les accès pour améliorer l'efficacité grâce à l'IA sans risquer la perte ou le vol de données.",
       ],
     },
     faq: {
@@ -184,13 +236,13 @@ const fr = {
         {
           id: 'faq-lieu',
           title: 'Travaillez-vous sur place ou à distance?',
-          paragraphs: ['Les deux.'],
+          paragraphs: ['Je travaille sur place et à distance.'],
         },
         {
           id: 'faq-subvention',
           title: 'Mon projet est-il admissible à une subvention?',
           paragraphs: [
-            'Peut-être. Le <a href="/subventions">sélecteur de subventions</a> vous montre les programmes qui pourraient viser votre projet.',
+            'Votre projet est peut-être admissible. Le <a href="/subventions">sélecteur de subventions</a> vous montre les programmes qui pourraient viser votre projet.',
           ],
         },
       ],
@@ -201,7 +253,7 @@ const fr = {
     title: 'Contact',
     description: 'Parlez-moi de votre entreprise : réservez un appel de découverte de 30 minutes ou écrivez-moi.',
     intro:
-      "Parlez-moi de votre entreprise. Choisissez un moment qui vous convient pour un appel de découverte de 30 minutes, et on discutera de ce que vous voulez accomplir. Vous pouvez aussi m'écrire à l'adresse plus bas sur cette page. Réponse en 48 h ouvrables.",
+      "Parlez-moi de votre entreprise. Choisissez un moment qui vous convient pour un appel de découverte de 30 minutes, et on discutera de ce que vous voulez accomplir. Vous pouvez aussi m'écrire à l'adresse plus bas sur cette page. Je réponds en 48 h ouvrables.",
     meeting: {
       text: 'Planifier une rencontre',
       href: 'https://nextcloud.ma-lalonde.dev/apps/calendar/appointment/KYDBfebmYHg7',
@@ -217,14 +269,14 @@ const fr = {
   grants: {
     title: 'Subventions',
     description:
-      "Subventions, prêts et crédits d'impôt du Québec et du Canada qui pourraient payer une partie de votre projet. Indiquez la taille, le secteur et le territoire de votre entreprise pour voir lesquels pourraient le viser.",
+      "Des subventions, des prêts et des crédits d'impôt du Québec et du Canada pourraient payer une partie de votre projet. Indiquez la taille, le secteur et le territoire de votre entreprise pour voir lesquels pourraient le viser.",
     intro:
       "Plusieurs programmes peuvent payer une partie de votre projet, dont mes honoraires. Je vous dis lequel vise votre projet; c'est l'organisme qui décide.",
     selector: {
       id: 'quels-programmes-pourraient-viser-votre-projet',
       title: 'Quels programmes pourraient viser votre projet?',
       paragraphs: [
-        "Tous les programmes sont listés ci-dessous. Répondez aux questions pour écarter ceux dont les critères de taille, de secteur, de territoire ou de type de projet ne correspondent pas à votre entreprise; les programmes écartés sont regroupés en bas, avec la raison. Chaque programme est une subvention, un prêt à rembourser ou un crédit d'impôt, et l'outil le précise. Les montants et les conditions changent : vérifiez-les auprès de l'organisme avant de vous engager.",
+        "Tous les programmes sont listés ci-dessous. Répondez aux questions pour écarter ceux dont les critères de taille, de secteur, de territoire ou de type de projet ne correspondent pas à votre entreprise; les programmes écartés sont regroupés en bas, et la raison de chacun est indiquée. Chaque programme est une subvention, un prêt à rembourser ou un crédit d'impôt, et l'outil le précise. Les montants et les conditions changent : vérifiez-les auprès de l'organisme avant de vous engager.",
       ],
     },
     order: {
@@ -232,19 +284,21 @@ const fr = {
       title: "L'ordre compte",
       paragraphs: [
         'La demande se dépose avant que quoi que ce soit soit signé ou dépensé. La plupart des programmes refusent les dépenses faites avant le dépôt de la demande, et certains comptent un contrat signé comme une dépense.',
-        "L'ordre à suivre : ma proposition, votre demande à l'organisme, son approbation, puis le contrat, puis les travaux.",
+        "Voici l'ordre à suivre : je fais ma proposition, vous faites votre demande à l'organisme, il l'approuve, puis vous signez le contrat, puis les travaux commencent.",
         'Aucun de ces programmes ne vous est garanti : je vous dis lequel semble viser votre projet, et c\'est l\'organisme qui décide. Pour en discuter, <a href="/contact">parlez-moi de votre entreprise</a>.',
       ],
     },
     verified: 'Vérifié le',
   },
 
-  projects: {
-    title: 'Projets',
+  articles: {
+    title: 'Articles',
     paragraphs: [
-      "Je programme depuis 2013, je construis des systèmes robotisés depuis 2015 et je fais rouler mes propres entreprises sur des logiciels auto-hébergés depuis 2021. Logiciel, électronique, microprogramme, instrumentation et production automatisée : je couvre autant l'automatisation purement logicielle que les systèmes intégrés.",
-      'Choisissez un projet ou un client dans la barre latérale pour la version complète.',
+      "Je programme depuis 2013, je construis des systèmes robotisés depuis 2015 et j'ai automatisé ma propre fabrique de chocolat. Voici mes projets, mes mandats clients et ce que j'en ai appris, parfois à mes dépens.",
     ],
+    filter: 'Filtrer par type',
+    all: 'Tous',
+    tags: { project: 'Projet', client: 'Mandat client', lesson: 'Leçon apprise', guide: 'Guide' },
   },
 
   notFound: {

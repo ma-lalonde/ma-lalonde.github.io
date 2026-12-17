@@ -1,0 +1,17 @@
+---
+import Article from '~/views/Article.astro';
+
+import { articlePath, getArticleEntries } from '~/utils/articles';
+
+export async function getStaticPaths() {
+  const entries = await getArticleEntries('fr');
+  return entries.map((entry) => ({
+    params: { slug: entry.id.slice('fr/'.length) },
+    props: { entry, path: articlePath(entry) },
+  }));
+}
+
+const { entry, path } = Astro.props;
+---
+
+<Article lang="fr" entry={entry} path={path} />

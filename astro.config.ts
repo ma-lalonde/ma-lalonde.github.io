@@ -22,8 +22,8 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 export default defineConfig({
   output: 'static',
 
-  // `offres.astro` becomes `offres.html` and `projets/index.astro` becomes `projets/index.html`: the files GitHub
-  // Pages serves for `/offres` and `/projets/`.
+  // `offres.astro` becomes `offres.html` and `articles/index.astro` becomes `articles/index.html`: the files GitHub
+  // Pages serves for `/offres` and `/articles/`.
   build: { format: 'preserve' },
   trailingSlash: 'ignore',
 

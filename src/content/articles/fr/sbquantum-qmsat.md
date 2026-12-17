@@ -1,6 +1,9 @@
 ---
 title: "SBQuantum et QMSat (2018-2020)"
-description: "SBQuantum et QMSat (2018-2020) : premier magnétomètre mono-carte de l'entreprise, dont la lignée du capteur est en orbite depuis mars 2026."
+description: "Avec SBQuantum et QMSat (2018-2020), j'ai contribué au premier magnétomètre mono-carte de l'entreprise, dont la lignée du capteur est en orbite depuis mars 2026."
+tag: project
+date: 2020-12-31
+image: '/images/qmsat_magneto.jpg'
 ---
 
 ## Résumé
@@ -23,9 +26,9 @@ Ce stage a mené à mon projet de fin d'études au baccalauréat, où on a trava
 
 ![qmsat-magnetometer](/images/qmsat_magneto.jpg)
 
-Les champs magnétiques se mesurent en envoyant de la lumière verte sur un diamant dopé pour exciter certains de ses électrons, en appliquant un champ micro-ondes pour les faire précesser, puis en renvoyant de la lumière verte sur le diamant et en lisant l'amplitude de la lumière rouge qu'il émet. Oui, de la lumière rouge. La combinaison de la direction et de l'intensité du champ magnétique, et de la fréquence des micro-ondes, change l'amplitude de la lumière rouge émise et permet de mesurer le champ magnétique ambiant.
+Les champs magnétiques se mesurent en envoyant de la lumière verte sur un diamant dopé pour exciter certains de ses électrons, en appliquant un champ micro-ondes pour les faire précesser, puis en renvoyant de la lumière verte sur le diamant et en lisant l'amplitude de la lumière rouge qu'il émet. Oui, c'est bien de la lumière rouge. La combinaison de la direction et de l'intensité du champ magnétique, et de la fréquence des micro-ondes, change l'amplitude de la lumière rouge émise et permet de mesurer le champ magnétique ambiant.
 
-Ci-dessous, les 8×3 pics de la séquence de calibration. Les pics viennent en 4 paires de 3 mini-pics, répartis autour d'une fréquence centrale de 2,87 GHz, une paire par orientation NV possible dans le réseau cristallin du diamant. Les trois mini-pics viennent d'un phénomène qu'on appelle _hyperfine splitting_ (séparation hyperfine), ce qui veut dire, en gros, que le circuit fonctionne assez bien pour donner de vraies mesures et pas juste du bruit. C'est... un peu compliqué.
+Ci-dessous, vous voyez les 8×3 pics de la séquence de calibration. Les pics viennent en 4 paires de 3 mini-pics, répartis autour d'une fréquence centrale de 2,87 GHz, une paire par orientation NV possible dans le réseau cristallin du diamant. Les trois mini-pics viennent d'un phénomène qu'on appelle _hyperfine splitting_ (séparation hyperfine), ce qui veut dire, en gros, que le circuit fonctionne assez bien pour donner de vraies mesures et pas juste du bruit. C'est... un peu compliqué.
 
 ![resonance-calibration-sequence](/images/quantum_magnetometer_resonance_rays.png)
 

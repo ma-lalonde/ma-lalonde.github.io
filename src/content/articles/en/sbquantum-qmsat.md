@@ -1,6 +1,9 @@
 ---
 title: "SBQuantum and QMSat (2018-2020)"
-description: "SBQuantum and QMSat (2018-2020): the company's first single-board magnetometer, whose sensor line has been in orbit since March 2026."
+description: "With SBQuantum and QMSat (2018-2020), I contributed to the company's first single-board magnetometer, whose sensor line has been in orbit since March 2026."
+tag: project
+date: 2020-12-31
+image: '/images/qmsat_magneto.jpg'
 ---
 
 ## Summary
@@ -23,7 +26,7 @@ This internship led to my bachelor's capstone project, where we worked on creati
 
 ![qmsat-magnetometer](/images/qmsat_magneto.jpg)
 
-Magnetic fields are measured by shooting green light on a doped diamond to excite some of its electrons, applying a microwave field to spin them, then re-shooting the diamond with green light and reading the amplitude of the red light it emits. Yes, red light. A combination of the direction and strength of the magnetic field, as well as the microwave frequency, will change the amplitude of the red light output and allow for measurement of the ambient magnetic field.
+Magnetic fields are measured by shooting green light on a doped diamond to excite some of its electrons, applying a microwave field to spin them, then re-shooting the diamond with green light and reading the amplitude of the red light it emits. Yes, it really is red light. A combination of the direction and strength of the magnetic field, as well as the microwave frequency, will change the amplitude of the red light output and allow for measurement of the ambient magnetic field.
 
 Below are shown the 8x3 peaks of the calibration sequence. The peaks come in 4 pairs of 3 mini-peaks, split around a central 2.87 GHz frequency, one for each possible NV orientation in the diamond crystal lattice. The three mini-peaks come from a phenomenon called _hyperfine splitting_ which, in short, means that the circuit works well enough to get actual measurements from it and not just a bunch of noise. It's... a little complicated.
 

@@ -1,5 +1,8 @@
 ---
 title: "Catena (depuis 2026)"
+tag: project
+date: 2026-12-16
+icon: 'tabler:server-2'
 ---
 
 ## Résumé
@@ -8,7 +11,7 @@ title: "Catena (depuis 2026)"
 
 **Problème** - Les PME veulent sortir des logiciels facturés par employé. Presque aucune ne peut opérer l'alternative. Installer les logiciels, c'est la partie facile. Ce qui coule l'auto-hébergement dans une entreprise de quinze personnes, c'est la sauvegarde que personne n'a vérifiée, la mise à jour que personne n'ose appliquer et l'identifiant que personne ne sait comment révoquer.
 
-**Mon rôle** - Seul architecte et développeur. Conception du produit, installateur, interface d'administration, sauvegarde et restauration, documentation bilingue, et le banc de test automatisé qui prouve que tout fonctionne encore après chaque changement.
+**Mon rôle** - J'ai été seul architecte et développeur. J'ai conçu le produit, l'installateur, l'interface d'administration, la sauvegarde et la restauration, la documentation bilingue, et le banc de test automatisé qui prouve que tout fonctionne encore après chaque changement.
 
 **Résultat** - Un serveur vierge devient une suite d'applications d'affaires en marche, avec authentification, sauvegardes, surveillance et restauration intégrées dès le départ plutôt qu'ajoutées après coup. Chaque affirmation sur le site du produit remonte à un scénario automatisé qui a roulé et qui a passé. C'est la compilation qui applique cette règle, pas la bonne volonté.
 
@@ -24,4 +27,4 @@ Le volet conformité est bâti de la même façon. Les sauvegardes aboutissent s
 
 Deux morceaux sont volontairement publics sur GitHub : l'installateur et le catalogue d'applications. N'importe qui peut lire ce qui va rouler sur son serveur avant que ça roule.
 
-Plus de détails sur [catena.run](https://catena.run).
+Vous trouverez plus de détails sur [catena.run](https://catena.run).

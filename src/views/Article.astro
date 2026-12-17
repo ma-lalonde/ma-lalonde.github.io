@@ -1,0 +1,35 @@
+---
+import { render, type CollectionEntry } from 'astro:content';
+
+import PageLayout from '~/layouts/PageLayout.astro';
+import PageHeader from '~/components/widgets/PageHeader.astro';
+
+import { getStrings, type Lang } from '~/i18n';
+import { articlesIndexPath } from '~/utils/articles';
+
+export interface Props {
+  lang: Lang;
+  entry: CollectionEntry<'articles'>;
+  path: string;
+}
+
+const { lang, entry, path } = Astro.props;
+const { articles } = getStrings(lang);
+const { Content } = await render(entry);
+const { title, description, tag } = entry.data;
+---
+
+<PageLayout metadata={{ title, description, path }} lang={lang}>
+  <PageHeader
+    title={title}
+    eyebrow={{ text: articles.title, href: articlesIndexPath(lang) }}
+    tag={articles.tags[tag]}
+  />
+  <div class="mx-auto max-w-4xl px-4 py-10 sm:px-6 md:py-14">
+    <article
+      class="prose prose-lg max-w-3xl prose-headings:font-heading prose-headings:tracking-tight prose-h2:mt-12 prose-a:text-link prose-img:rounded-2xl prose-img:border prose-img:border-border prose-img:shadow-card"
+    >
+      <Content />
+    </article>
+  </div>
+</PageLayout>
