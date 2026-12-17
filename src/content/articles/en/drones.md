@@ -1,6 +1,9 @@
 ---
 title: "VAMUdeS (2016-2018)"
-description: "VAMUdeS (2016-2018): Université de Sherbrooke's autonomous drone team, winner of the AUVSI-SUAS competition three years in a row."
+description: "VAMUdeS (2016-2018) is Université de Sherbrooke's autonomous drone team, which won the AUVSI-SUAS competition three years in a row."
+tag: project
+date: 2018-12-31
+image: '/images/vamudes_artemis.jpg'
 ---
 
 ## Summary
@@ -20,14 +23,14 @@ description: "VAMUdeS (2016-2018): Université de Sherbrooke's autonomous drone 
 ![Artemis](/images/vamudes_artemis.jpg)
 
 I joined [VAMUdeS](https://www.facebook.com/VAMUdeS/) as soon as I started my electrical engineering undergrad. It was a lot of fun and definitely the best part of my studies. The projects I led include:
-- Create a georeferenced aerial surveillance system with a verified 3 metres raw accuracy (from a vibrating drone flying 60 metres above ground at 20 m/s)
-- Design a control GUI to monitor and control said surveillance system, including filtering data based on geofences
-- Upgrade the three antenna systems and manage RF interference between the manual pilot, autopilot, and camera antennas
-- Design a hexacopter drone from the ground up (although the frame was adjusted with simulations from another mechanical engineering student)
-- Implement network QoS for an aerial surveillance system with sometimes _very poor_ bandwidth
-- Create obstacle avoidance algorithms
-- Design a few power circuits to keep the drones flying
-- Pass on the knowledge to the next generation of _Vamudiens_
+- I created a georeferenced aerial surveillance system with a verified 3 metres raw accuracy (from a vibrating drone flying 60 metres above ground at 20 m/s).
+- I designed a control GUI to monitor and control said surveillance system, including filtering data based on geofences.
+- I upgraded the three antenna systems and managed RF interference between the manual pilot, autopilot, and camera antennas.
+- I designed a hexacopter drone from the ground up (although the frame was adjusted with simulations from another mechanical engineering student).
+- I implemented network QoS for an aerial surveillance system with sometimes _very poor_ bandwidth.
+- I created obstacle avoidance algorithms.
+- I designed a few power circuits to keep the drones flying.
+- I passed on the knowledge to the next generation of _Vamudiens_.
 
 ![Orion](/images/vamudes_orion.jpg)
 

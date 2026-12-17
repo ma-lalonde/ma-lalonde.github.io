@@ -9,7 +9,7 @@ const en: Strings = {
     ogLocale: 'en_US',
   },
   description:
-    'Modernization, automation and optimization for small business: time and money saved, higher productivity and yield, data kept secure and under your control.',
+    'I help small food processors and manufacturers measure their production, automate what is worth it and train their team to run it themselves.',
 
   ui: {
     skipToContent: 'Skip to content',
@@ -23,7 +23,7 @@ const en: Strings = {
     links: [
       { text: 'Home', href: '/en/' },
       { text: 'Offers', href: '/en/offers' },
-      { text: 'Projects', href: '/en/projects/' },
+      { text: 'Articles', href: '/en/articles/' },
       { text: 'Grants', href: '/en/grants' },
     ],
     contact: { text: 'Contact', href: '/en/contact' },
@@ -33,83 +33,135 @@ const en: Strings = {
   },
 
   home: {
-    title: 'Marc-Antoine Lalonde | Digital services for small businesses',
+    title: 'Marc-Antoine Lalonde | Measurement and automation for small manufacturers',
     name: 'Marc-Antoine Lalonde, B. Eng.',
-    role: 'Digital Transformation',
-    keywords: ['Automation', 'Instrumentation', 'Data security', 'Digital sovereignty'],
+    headline: 'Measure your production. Automate what is worth it.',
+    subtitle:
+      'I work with small food processors and manufacturers, from the diagnostic until your team runs things on its own.',
+    keywords: ['Measurement and instrumentation', 'Automation', 'Training', 'Data security'],
     actions: [
-      { text: 'Tell me about your business', href: '/en/contact' },
-      { text: 'See the offers', href: '/en/offers' },
+      { text: 'Tell me about your production', href: '/en/contact' },
+      { text: 'See examples of pilot projects', href: '#pilot-projects' },
     ],
-    quote:
-      'Today, anyone can build and publish an app. But what about deployment, backups, updates, security? That is where an expert who can weight the pros and cons of different technologies against needs proves their worth.',
-    features: [
-      {
-        icon: 'tabler:arrows-shuffle',
-        title: 'Automate',
-        description:
-          'Save hours by moving off paper and spreadsheets, connecting and syncing your software, and eliminating copy-pasting and manual steps.',
-      },
-      {
-        icon: 'tabler:adjustments-horizontal',
-        title: 'Optimize',
-        description:
-          'Eliminate delays, improve yields and raise the quality of your services by measuring, instrumenting and tuning your processes, from the office to the production line.',
-      },
-      {
-        icon: 'tabler:shield-lock',
-        title: 'Secure your data',
-        description:
-          "Meet your legal obligations and protect your data and your customers' data, including when you use AI, with proven backup methods, centralized access management procedures and rigorous compliance with Quebec's Law 25 and PIPEDA.",
-      },
-      {
-        icon: 'tabler:server-2',
-        title: 'Self-host your data and applications',
-        description:
-          'Reduce your dependence and your costs with open-source or custom software tailored to your needs, hosted on the infrastructure of your choice.',
-      },
-    ],
+    situations: {
+      id: 'sound-familiar',
+      title: 'Sound familiar?',
+      items: [
+        'Production sheets and purchase orders are still on paper.',
+        'The same information is typed again from one file or program to another.',
+        'A machine stops often, and nobody really knows why or what it costs.',
+        'Stock piles up, or something runs out at the wrong time.',
+        'Production and delivery times stretch out when demand goes up.',
+        "The settings and recipes live in one person's head.",
+      ],
+    },
+    proof: {
+      id: 'what-i-have-done',
+      title: 'What I have done',
+      items: [
+        {
+          icon: 'tabler:building-factory',
+          title: 'My bean-to-bar chocolate factory',
+          description:
+            'I founded and ran Chocolat Infini from 2024 to 2026. I added remote control to every machine and, by instrumenting the workshop, won back more than 10 person-hours and more than a day of machine time every week. Chocolat Infini won gold medals at the Craft Chocolat Challenge 2025, after less than a year in operation.',
+        },
+        {
+          icon: 'tabler:plant-2',
+          title: 'Mushroom production',
+          description:
+            'For West Coast Fungi, I designed and deployed a system that measures, monitors and controls the humidity and CO2 of a mushroom greenhouse.',
+        },
+        {
+          icon: 'tabler:cpu',
+          title: 'Robotics and instrumentation',
+          description:
+            'I have been building robotic systems since 2015. I designed autonomous drones, custom electronics and firmware, and I worked on a quantum magnetometer and the program that took it to orbit.',
+        },
+      ],
+      more: 'Read the articles',
+    },
     steps: {
       id: 'i-support-you-at-every-step',
-      title: 'I support you at every step',
+      title: 'From the diagnostic to a self-sufficient team',
+      subtitle:
+        'Many firms stop at the plan or at the office. I stay until your team runs the system on its own on the shop floor, with no commission from any vendor.',
       items: [
         {
           icon: 'tabler:message-circle',
-          title: 'Discovery and written feedback',
-          description:
-            'Free. Tell me about your business and your day-to-day, and I will tell you what I can help with.',
+          title: 'Free discovery and feedback',
+          description: 'Tell me about your production and your day-to-day, and I will tell you what I can help with.',
         },
         {
           icon: 'tabler:zoom-check',
-          title: 'Feasibility and diagnostic',
-          description: 'What is worth doing, and what it takes.',
+          title: 'Diagnostic and measurements',
+          description: 'I measure your processes to find where you could get the best return on investment.',
         },
         {
           icon: 'tabler:clipboard-list',
           title: 'Plan',
-          description: 'A specification and a test plan in plain language.',
+          description: 'I write a specification and a test plan in plain language that we review together.',
         },
         {
           icon: 'tabler:tool',
           title: 'Implementation',
-          description: 'Step by step, tested by me and approved by you.',
+          description: 'I implement the system step by step. I test it; you approve it.',
+        },
+        {
+          icon: 'tabler:school',
+          title: 'Training',
+          description: 'I teach your team to use the system and give it the documentation to keep it running.',
         },
         {
           icon: 'tabler:lifebuoy',
-          title: 'Follow-up and support',
-          description: 'Updates, backups and fixes.',
+          title: 'Self-sufficiency and support',
+          description: 'Your team takes over. I am available for updates, backups and fixes.',
         },
       ],
     },
+    pilots: {
+      id: 'pilot-projects',
+      title: "Let's start gently with a pilot project",
+      subtitle:
+        'A pilot project is a small fixed-price project that covers one machine or one process and gives a measurable result. Here are a few examples:',
+      items: [
+        {
+          icon: 'tabler:chart-bar',
+          title: 'Where does machine time go?',
+          description:
+            'I connect one to three machines to see when they are running, waiting or stopped, and why. After a few weeks, I put numbers on the three biggest time losses.',
+        },
+        {
+          icon: 'tabler:temperature',
+          title: 'Temperature and humidity monitoring',
+          description:
+            'I measure the temperature and humidity of your cold rooms, fridges and production rooms continuously. You get alerts on your phone and records an inspector can read.',
+        },
+        {
+          icon: 'tabler:file-text',
+          title: 'A paper form that goes digital',
+          description:
+            'You fill in a batch, inspection or traceability sheet on a tablet, and you can search and export it.',
+        },
+        {
+          icon: 'tabler:shield-check',
+          title: 'Backup and security check',
+          description: 'I test your backups, audit your networks and access, and do the most urgent fixes.',
+        },
+      ],
+    },
+    recent: {
+      title: 'Recent articles',
+      all: 'All articles',
+    },
     grants: 'Your projects <a href="/en/grants">may qualify for some grants</a>; let\'s talk about it!',
-    callToAction: { text: 'Tell me about your business', href: '/en/contact' },
-    reply: 'Reply within 2 business days.',
+    callToAction: { text: 'Tell me about your production', href: '/en/contact' },
+    reply: 'I reply within 2 business days.',
   },
 
   offers: {
     title: 'Offers',
     description:
-      "Marc-Antoine Lalonde's offers for small businesses: small projects at $150/h, custom projects, AI deployed safely, maintenance, automation examples and frequently asked questions.",
+      'Marc-Antoine Lalonde offers small projects at $150/h, custom projects, AI deployed safely and maintenance to small businesses. This page gives automation examples and answers frequently asked questions.',
     intro:
       'Everything starts with a free discovery meeting and written feedback. Then you choose what fits the size of your project.',
     offers: [
@@ -118,7 +170,7 @@ const en: Strings = {
         icon: 'tabler:clock-hour-4',
         title: 'Pay as you go',
         paragraphs: [
-          'For small projects: $150 an hour, billed in 30-minute increments. You pay for what is done, with no quote.',
+          'For small projects, I charge $150 an hour, in 30-minute increments. You pay for what is done, with no quote.',
         ],
       },
       {
@@ -126,7 +178,7 @@ const en: Strings = {
         icon: 'tabler:route',
         title: 'Custom projects',
         paragraphs: [
-          'For larger projects: a diagnostic, a plan, then the implementation. The price is set per project, per stage, after the free discovery. Your project <a href="/en/grants">may qualify for grants</a>.',
+          'For larger projects, I do a diagnostic, a plan, then the implementation and the training. The price is set for each stage of the project, after the free discovery. Your project <a href="/en/grants">may qualify for grants</a>.',
         ],
       },
       {
@@ -134,17 +186,17 @@ const en: Strings = {
         icon: 'tabler:sparkles',
         title: 'AI, safely',
         paragraphs: [
-          'Use AI without exposing your business. I protect your data from loss and from unauthorized access, and your customers\' data from leaking. I also build full applications, with their test bench, using AI. <a href="https://catena.run">Catena</a> is the public example.',
+          'Use AI without exposing your business or your customers. I protect your data from loss and from unauthorized access, and your customers\' data from leaking. I also build full applications, with their test bench, using AI. <a href="https://catena.run">Catena</a> is the public example.',
         ],
       },
       {
         id: 'maintenance',
         icon: 'tabler:refresh',
         title: 'Maintenance',
-        paragraphs: ['Two ways to go:'],
+        paragraphs: ['There are two ways to go:'],
         list: [
           '<strong>One price</strong> - I deliver the system, it runs daily and you operate it.',
-          '<strong>Monthly subscription</strong> - I keep it running, fixes included. Prepaid for 1 year, then pay as you go or monthly.',
+          '<strong>Monthly subscription</strong> - I keep it running and I do the fixes. You prepay for 1 year, then pay as you go or monthly.',
         ],
       },
     ],
@@ -152,12 +204,12 @@ const en: Strings = {
       id: 'examples',
       title: 'Examples of automations delivered',
       items: [
-        'Manual data entry from a paper document, a spreadsheet or one piece of software into another',
-        'Connected instruments, with data collected automatically and gathered in an intuitive dashboard',
-        'Automatic monitoring and control of a climate or a machine',
-        'Connecting files and databases previously isolated in silos, to make them accessible and to increase the speed, accuracy and efficiency of processes',
-        'Automatic and secure backups, updates and deployments',
-        'Data anonymization, separation of steps and access management, to improve efficiency with AI without risking the loss or theft of data',
+        'Transfer data from a paper document, a spreadsheet or one piece of software to another with no human input.',
+        'Collect measurements with connected instruments and gather them automatically in an intuitive dashboard.',
+        'Monitor and control a climate or a machine automatically, with remote visibility.',
+        'Connect files, software and databases previously isolated, to make them accessible and increase the speed, accuracy and efficiency of processes.',
+        'Automate and validate backups, updates and deployments.',
+        'Anonymize and pseudonymize data before using it with AI or another external system, without risking the loss or theft of data.',
       ],
     },
     faq: {
@@ -180,13 +232,13 @@ const en: Strings = {
         {
           id: 'faq-location',
           title: 'Do you work on site or remotely?',
-          paragraphs: ['Both.'],
+          paragraphs: ['I work mostly remotely and travel when the work calls for it.'],
         },
         {
           id: 'faq-grant',
           title: 'Is my project eligible for a grant?',
           paragraphs: [
-            'Maybe. The <a href="/en/grants">grant selector</a> shows you the programs that could target your project.',
+            'Your project may be eligible. The <a href="/en/grants">grant selector</a> shows you the programs that could target your project.',
           ],
         },
       ],
@@ -197,7 +249,7 @@ const en: Strings = {
     title: 'Contact',
     description: 'Tell me about your business: book a 30-minute discovery call or write to me.',
     intro:
-      "Tell me about your business. Pick a time that works for you for a 30-minute discovery call, and we'll talk about what you want to accomplish. You can also write to me at the address further down this page. Reply within 2 business days.",
+      "Tell me about your business. Pick a time that works for you for a 30-minute discovery call, and we'll talk about what you want to accomplish. You can also write to me at the address further down this page. I reply within 2 business days.",
     meeting: {
       text: 'Schedule a meeting',
       href: 'https://nextcloud.ma-lalonde.dev/apps/calendar/appointment/KYDBfebmYHg7',
@@ -213,14 +265,14 @@ const en: Strings = {
   grants: {
     title: 'Grants',
     description:
-      'Quebec and Canadian grants, loans and tax credits that might pay part of your project. Enter your business size, industry and territory to see which ones might cover it.',
+      'Quebec and Canadian grants, loans and tax credits might pay part of your project. Enter your business size, industry and territory to see which ones might cover it.',
     intro:
       'Several programs can pay part of your project, including my fees. I tell you which one targets your project; the administrator decides.',
     selector: {
       id: 'which-programs-might-cover-your-project',
       title: 'Which programs might cover your project?',
       paragraphs: [
-        'Every program is listed below. Answer the questions to rule out the programs whose size, industry, territory or project-type criteria do not match your business; ruled-out programs are folded at the bottom with the reason. Each program is a grant, a loan you repay or a tax credit, and the tool says which. Amounts and conditions change, so check them with the administrator before you commit.',
+        'Every program is listed below. Answer the questions to rule out the programs whose size, industry, territory or project-type criteria do not match your business; ruled-out programs are folded at the bottom, and the reason for each is shown. Each program is a grant, a loan you repay or a tax credit, and the tool says which. Amounts and conditions change, so check them with the administrator before you commit.',
       ],
     },
     order: {
@@ -228,19 +280,21 @@ const en: Strings = {
       title: 'Order matters',
       paragraphs: [
         'The application is filed before anything is signed or spent. Most programs refuse expenses made before the application is filed, and some count a signed contract as an expense.',
-        'The order to follow: my proposal, your application to the administrator, its approval, then the contract, then the work.',
+        'Here is the order to follow: I make my proposal, you apply to the administrator, it approves, then you sign the contract, then the work starts.',
         'None of these programs is guaranteed to you: I tell you which one seems to target your project, and the administrator decides. To discuss it, <a href="/en/contact">tell me about your business</a>.',
       ],
     },
     verified: 'Verified on',
   },
 
-  projects: {
-    title: 'Projects',
+  articles: {
+    title: 'Articles',
     paragraphs: [
-      'I have been writing software since 2013, building robotic systems since 2015, and running my own businesses on self-hosted software since 2021. Software, electronics, firmware, instrumentation and automated production: I cover pure software automation as well as integrated systems.',
-      'Pick a project or a client from the sidebar for the full write-up.',
+      'I have been writing software since 2013, building robotic systems since 2015, and I automated my own chocolate factory. Here are my projects, my client work and what I learned from them, sometimes the hard way.',
     ],
+    filter: 'Filter by type',
+    all: 'All',
+    tags: { project: 'Project', client: 'Client work', lesson: 'Lesson learned', guide: 'Guide' },
   },
 
   notFound: {

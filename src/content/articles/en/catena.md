@@ -1,5 +1,8 @@
 ---
 title: "Catena (since 2026)"
+tag: project
+date: 2026-12-16
+icon: 'tabler:server-2'
 ---
 
 ## Summary
@@ -8,7 +11,7 @@ title: "Catena (since 2026)"
 
 **Problem** - Small businesses want out of per-seat software. Almost none can operate the alternative. Installing the applications is the easy part. What sinks self-hosting for a fifteen-person company is the backup nobody verified, the update nobody dares apply, and the credential nobody knows how to revoke.
 
-**My role** - Sole architect and engineer. Product design, the installer, the admin interface, backup and restore, the bilingual documentation, and the automated test bench that proves it all still works after every change.
+**My role** - I was the sole architect and engineer. I designed the product, the installer, the admin interface, backup and restore, the bilingual documentation, and the automated test bench that proves it all still works after every change.
 
 **Outcome** - A bare server becomes a running suite of business applications, with sign-in, backups, monitoring and restore built in from the start rather than bolted on afterward. Every claim on the product site traces back to an automated scenario that ran and passed. That rule is enforced by the build, not by good intentions.
 
@@ -24,4 +27,4 @@ The compliance side is built the same way. Backups land on storage the client ow
 
 Two pieces are deliberately public on GitHub: the installer and the application catalog. Anyone can read what will run on their server before it runs.
 
-More at [catena.run](https://catena.run).
+You can find more at [catena.run](https://catena.run).

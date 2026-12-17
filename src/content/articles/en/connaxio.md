@@ -1,13 +1,16 @@
 ---
 title: "Connaxio (2021-2024)"
-description: "Connaxio (2021-2024): my first business, custom electronics, firmware and automation for small teams, labs and farms."
+description: "Connaxio (2021-2024) is my first business, where I did custom electronics, firmware and automation for small teams, labs and farms."
+tag: project
+date: 2024-12-31
+image: '/images/boards_overview.jpg'
 ---
 
 ## Summary
 
 **Context** - Connaxio was my first business: a small electronics and software consulting and PCB shop that I founded and ran solo from 2021 to 2024.
 
-**Problem** - Small teams, labs, and farms needed help shipping custom electronics, firmware, and automation without the overhead of a large supplier. The hard part: the same person had to be comfortable going from schematic to deployed system, because handoffs between specialists are exactly where small projects die.
+**Problem** - Small teams, labs, and farms needed help shipping custom electronics, firmware, and automation without the overhead of a large supplier. The hard part was that the same person had to be comfortable going from schematic to deployed system, because handoffs between specialists are exactly where small projects die.
 
 **My role** - I did every part of the work myself, from schematic capture and PCB layout to in-house pick-and-place assembly, firmware, client engagement, and day-to-day operations.
 

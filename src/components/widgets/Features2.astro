@@ -1,33 +1,42 @@
 ---
 import { Icon } from 'astro-icon/components';
+import Headline from '~/components/ui/Headline.astro';
 import WidgetWrapper from '~/components/ui/WidgetWrapper.astro';
 import { getColumnsClass } from '~/utils/utils';
 import type { Item } from '~/types';
 
-// Icon cards. A card's `id` goes on its heading, so `#id` links land on it; its description is HTML.
+// Icon cards, with an optional title and subtitle above. A card's `id` goes on its heading, so `#id` links land on
+// it; its description is HTML.
 
 export interface Props {
+  /** Id of the title, for `#id` links. */
+  id?: string;
+  title?: string;
+  subtitle?: string;
   items: Array<Item>;
   columns?: number;
   containerClass?: string;
 }
 
-const { items, columns = 2, containerClass = '' } = Astro.props;
+const { id, title, subtitle, items, columns = 2, containerClass = '' } = Astro.props;
+// The section title is an h2, so its cards are h3; without a section title the cards are the h2s.
+const CardTitle = title ? 'h3' : 'h2';
 ---
 
 <WidgetWrapper containerClass={containerClass}>
+  <Headline id={id} title={title} subtitle={subtitle} />
   <div class:list={['grid gap-5 md:gap-6', getColumnsClass(columns)]}>
     {
-      items.map(({ id, title, description, icon }) => (
+      items.map(({ id: itemId, title: itemTitle, description, icon }) => (
         <div class="flex flex-col rounded-2xl border border-border bg-surface p-7 shadow-card md:p-8">
           {icon && (
             <span class="mb-5 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-badge text-badge-foreground">
               <Icon name={icon} class="h-6 w-6" aria-hidden="true" />
             </span>
           )}
-          <h2 id={id} class="scroll-mt-24 font-heading text-xl font-semibold tracking-tight text-heading">
-            {title}
-          </h2>
+          <CardTitle id={itemId} class="scroll-mt-24 font-heading text-xl font-semibold tracking-tight text-heading">
+            {itemTitle}
+          </CardTitle>
           {description && (
             <div
               class="mt-3 text-muted leading-relaxed text-links [&_p+p]:mt-3 [&_strong]:text-heading [&_ul]:mt-3 [&_ul]:list-disc [&_ul]:space-y-2 [&_ul]:pl-5 [&_li]:marker:text-control"
@@ -38,4 +47,5 @@ const { items, columns = 2, containerClass = '' } = Astro.props;
       ))
     }
   </div>
+  <slot />
 </WidgetWrapper>

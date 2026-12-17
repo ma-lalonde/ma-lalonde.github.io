@@ -3,12 +3,12 @@ This bilingual website is primarily in French. In case of difference between the
 # Agent instructions
 
 The consulting site of Marc-Antoine Lalonde, built from the AstroWind template (Astro 7, Tailwind CSS 4, static
-output). README.md says how to run, build, add a project page and deploy.
+output). README.md says how to run, build, add an article and deploy.
 
 ## Do
 
 - Put every visible text outside the Markdown pages in `src/i18n/fr.ts` and `src/i18n/en.ts`, and keep both files in
-  step. Project pages and the privacy policy live in `src/content/` in both languages.
+  step. Articles and the privacy policy live in `src/content/` in both languages.
 - Give every new page a French and an English address in `src/i18n/locale-map.ts`; keep existing addresses and heading
   ids, other sites link to them.
 - Colours come from the tokens in `src/components/CustomStyles.astro` (light and dark); check contrast in both themes

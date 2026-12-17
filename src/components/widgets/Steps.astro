@@ -10,15 +10,17 @@ export interface Props {
   /** Id of the title, for `#id` links. */
   id?: string;
   title: string;
+  subtitle?: string;
   items: Array<Item>;
 }
 
-const { id, title, items } = Astro.props;
+const { id, title, subtitle, items } = Astro.props;
+const lgColumns = items.length === 6 ? 'lg:grid-cols-6' : 'lg:grid-cols-5';
 ---
 
 <WidgetWrapper containerClass="max-w-6xl" bandClass="border-y border-border bg-surface/60">
-  <Headline id={id} title={title} />
-  <ol class="grid gap-8 lg:grid-cols-5 lg:gap-6">
+  <Headline id={id} title={title} subtitle={subtitle} />
+  <ol class:list={['grid gap-8 lg:gap-6', lgColumns]}>
     {
       items.map(({ title: itemTitle, description, icon }, index) => (
         <li class="relative flex gap-5 lg:flex-col lg:gap-0 lg:text-center">

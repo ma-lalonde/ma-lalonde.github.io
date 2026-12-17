@@ -1,0 +1,68 @@
+---
+import PageLayout from '~/layouts/PageLayout.astro';
+import PageHeader from '~/components/widgets/PageHeader.astro';
+import ArticleCard from '~/components/ArticleCard.astro';
+
+import { ARTICLE_TAGS } from '~/content.config';
+import { getStrings, type Lang } from '~/i18n';
+import { localePath } from '~/i18n/locale-map';
+import { getArticleCards } from '~/utils/articles';
+
+export interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const { articles } = getStrings(lang);
+const cards = await getArticleCards(lang);
+const tags = ARTICLE_TAGS.filter((tag) => cards.some((card) => card.tag === tag));
+---
+
+<PageLayout metadata={{ title: articles.title, path: localePath(lang, '/articles/') }} lang={lang}>
+  <PageHeader title={articles.title} lead={articles.paragraphs} containerClass="max-w-7xl" />
+  <div class="mx-auto max-w-7xl px-4 py-10 sm:px-6 md:py-14">
+    <div data-article-filter role="group" aria-label={articles.filter} class="mb-8 flex flex-wrap gap-2" hidden>
+      {
+        [{ tag: '', label: articles.all }, ...tags.map((tag) => ({ tag, label: articles.tags[tag] }))].map(
+          ({ tag, label }) => (
+            <button
+              type="button"
+              data-tag={tag}
+              aria-pressed={tag === '' ? 'true' : 'false'}
+              class="rounded-full border border-border bg-surface px-4 py-2 text-sm text-default transition hover:text-link aria-pressed:border-primary aria-pressed:bg-badge aria-pressed:font-semibold aria-pressed:text-badge-foreground"
+            >
+              {label}
+            </button>
+          )
+        )
+      }
+    </div>
+    <ul class="grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
+      {
+        cards.map((card) => (
+          <li data-article-tag={card.tag}>
+            <ArticleCard article={card} tagLabel={articles.tags[card.tag]} />
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</PageLayout>
+
+<script>
+  const filter = document.querySelector<HTMLElement>('[data-article-filter]');
+  if (filter) {
+    filter.hidden = false;
+    const buttons = filter.querySelectorAll<HTMLButtonElement>('button');
+    const cards = document.querySelectorAll<HTMLElement>('[data-article-tag]');
+    buttons.forEach((button) => {
+      button.addEventListener('click', () => {
+        const tag = button.dataset.tag;
+        buttons.forEach((other) => other.setAttribute('aria-pressed', String(other === button)));
+        cards.forEach((card) => {
+          card.hidden = Boolean(tag) && card.dataset.articleTag !== tag;
+        });
+      });
+    });
+  }
+</script>

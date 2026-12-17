@@ -1,0 +1,31 @@
+---
+import { Icon } from 'astro-icon/components';
+import Headline from '~/components/ui/Headline.astro';
+import WidgetWrapper from '~/components/ui/WidgetWrapper.astro';
+
+// A title and subtitle above a two-column list, each item marked with a check.
+
+export interface Props {
+  /** Id of the title, for `#id` links. */
+  id?: string;
+  title?: string;
+  subtitle?: string;
+  items: Array<string>;
+}
+
+const { id, title, subtitle, items } = Astro.props;
+---
+
+<WidgetWrapper containerClass="max-w-5xl">
+  <Headline id={id} title={title} subtitle={subtitle} />
+  <ul class="grid gap-x-10 gap-y-5 md:grid-cols-2">
+    {
+      items.map((item) => (
+        <li class="flex items-start gap-3 text-lg leading-snug text-default">
+          <Icon name="tabler:check" class="mt-0.5 h-6 w-6 shrink-0 text-link" aria-hidden="true" />
+          <span>{item}</span>
+        </li>
+      ))
+    }
+  </ul>
+</WidgetWrapper>

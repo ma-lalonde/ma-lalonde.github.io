@@ -1,6 +1,9 @@
 ---
 title: "Connaxio (2021-2024)"
-description: "Connaxio (2021-2024) : ma première entreprise, de l'électronique sur mesure, du microprogramme et de l'automatisation pour de petites équipes, laboratoires et fermes."
+description: "Connaxio (2021-2024) est ma première entreprise, où j'ai fait de l'électronique sur mesure, du microprogramme et de l'automatisation pour de petites équipes, des laboratoires et des fermes."
+tag: project
+date: 2024-12-31
+image: '/images/boards_overview.jpg'
 ---
 
 ## Résumé
