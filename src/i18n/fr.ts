@@ -59,21 +59,21 @@ const fr = {
       items: [
         {
           icon: 'tabler:building-factory',
-          title: 'Ma propre fabrique de chocolat bean-to-bar',
+          title: 'Ma fabrique de chocolat bean-to-bar',
           description:
-            "J'ai fondé et fait rouler Chocolat Infini de 2024 à 2026. J'ai modifié chaque machine pour la piloter à distance, j'ai récupéré 3 à 5 heures par semaine sur la torréfaction et j'ai éliminé les lots mal tempérés. Chocolat Infini a remporté des médailles d'or au Craft Chocolat Challenge 2025.",
+            "J'ai fondé et fait rouler Chocolat Infini de 2024 à 2026. J'ai ajouté le contrôle à distance à chaque machine, ai récupéré plus de 10 heures de temps-homme et plus d'une journée de temps-machine par semaine en instrumentant l'atelier. Chocolat Infini a remporté des médailles d'or au Craft Chocolat Challenge 2025, après moins d'un an en opération.",
         },
         {
           icon: 'tabler:plant-2',
-          title: 'Une serre de production',
+          title: 'Une production de champignons',
           description:
-            "Pour West Coast Fungi, j'ai conçu et déployé un système qui mesure, contrôle et surveille l'humidité et le CO2 d'une serre de champignons.",
+            "Pour West Coast Fungi, j'ai conçu et déployé un système qui mesure, surveille et contrôle l'humidité et le CO2 d'une serre de champignons.",
         },
         {
           icon: 'tabler:cpu',
           title: 'Robotique et instrumentation',
           description:
-            "Je construis des systèmes robotisés depuis 2015. J'ai conçu des drones autonomes, des cartes électroniques et des microprogrammes sur mesure, et j'ai travaillé sur un magnétomètre dont la lignée est en orbite.",
+            "Je construis des systèmes robotisés depuis 2015. J'ai conçu des drones autonomes, des cartes électroniques et des microprogrammes sur mesure, et j'ai travaillé sur un magnétomètre quantique et son programme qui l'ont mené en orbite.",
         },
       ],
       more: 'Lire les articles',
@@ -82,73 +82,73 @@ const fr = {
       id: 'je-vous-accompagne-a-chacune-des-etapes',
       title: "Du diagnostic jusqu'à une équipe autonome",
       subtitle:
-        "Plusieurs firmes s'arrêtent au plan. Je reste jusqu'à ce que votre équipe fasse rouler le système elle-même, sans commission d'aucun fournisseur.",
+        "Plusieurs firmes s'arrêtent au plan ou au bureau. Je reste jusqu'à ce que votre équipe fasse rouler le système elle-même sur le plancher, sans commission d'aucun fournisseur.",
       items: [
         {
           icon: 'tabler:message-circle',
-          title: 'Découverte et rétroaction écrite',
+          title: 'Découverte et rétroaction gratuites',
           description:
-            'La découverte et la rétroaction écrite sont gratuites. Parlez-moi de votre production et de votre quotidien, et je vous indique avec quoi je peux vous aider.',
+            'Parlez-moi de votre production et de votre quotidien, et je vous indique avec quoi je peux vous aider.',
         },
         {
           icon: 'tabler:zoom-check',
           title: 'Diagnostic et mesures',
           description:
-            "Je mesure ce qui se passe vraiment avant de proposer quoi que ce soit. Ensuite, je vous dis ce qui vaut la peine d'être fait et ce que ça demande.",
+            'Je mesure vos processus pour déterminer où vous pourriez obtenir les meilleurs retours sur investissement.',
         },
         {
           icon: 'tabler:clipboard-list',
           title: 'Plan',
-          description: 'Je rédige une spécification et un plan de test en langage clair.',
+          description: 'Je rédige une spécification et un plan de test en langage clair que nous révisons ensemble.',
         },
         {
           icon: 'tabler:tool',
           title: 'Implantation',
-          description: "J'implante le système étape par étape. Je le teste et vous l'approuvez.",
+          description: "J'implante le système étape par étape. Je le teste; vous l'approuvez.",
         },
         {
           icon: 'tabler:school',
           title: 'Formation',
           description:
-            'Votre équipe apprend à utiliser et à entretenir le système, et je lui fournis la documentation.',
+            "J'apprends à votre équipe à utiliser le système et je lui fournis la documentation pour le garder en marche.",
         },
         {
           icon: 'tabler:lifebuoy',
           title: 'Autonomie et soutien',
           description:
-            'Votre équipe prend le relais. Si vous le souhaitez, je fais les mises à jour, les sauvegardes et les correctifs.',
+            'Votre équipe prend le relais. Je suis disponible pour les mises à jour, les sauvegardes et les correctifs.',
         },
       ],
     },
     pilots: {
       id: 'projets-pilotes',
-      title: 'Par où commencer? Un projet pilote',
+      title: 'Commençons en douceur par un projet pilote',
       subtitle:
-        'Un projet pilote est un petit projet à prix fixe qui porte sur une machine ou un procédé et qui donne un résultat mesurable. Voici quelques exemples.',
+        'Un projet pilote est un petit projet à prix fixe qui porte sur une machine ou un procédé et qui donne un résultat mesurable. Voici quelques exemples:',
       items: [
         {
           icon: 'tabler:chart-bar',
           title: 'Où va le temps machine?',
           description:
-            "Je branche une à trois machines pour savoir si elles sont en marche, en attente ou arrêtées, et l'opérateur note la raison de chaque arrêt. Après quelques semaines, je chiffre les trois plus grandes pertes de temps.",
+            'Je branche une à trois machines pour savoir quand elles sont en marche, en attente ou arrêtées, et pourquoi. Après quelques semaines, je chiffre les trois plus grandes pertes de temps.',
         },
         {
           icon: 'tabler:temperature',
-          title: 'Température et humidité sous surveillance',
+          title: "Surveillance de la température et de l'humidité",
           description:
             "Je mesure en continu la température et l'humidité de vos chambres froides, de vos réfrigérateurs et de vos salles de production. Vous recevez des alertes sur votre téléphone et des registres qu'un inspecteur peut lire.",
         },
         {
           icon: 'tabler:file-text',
-          title: 'Un formulaire papier devenu numérique',
+          title: 'Un formulaire papier qui devient numérique',
           description:
             "Vous remplissez sur tablette une feuille de lot, d'inspection ou de traçabilité, et vous pouvez la chercher et l'exporter.",
         },
         {
           icon: 'tabler:shield-check',
-          title: 'Sauvegardes et sécurité vérifiées',
+          title: 'Vérification des sauvegardes et de la sécurité',
           description:
-            'Je vérifie les appareils branchés, je sépare le réseau des machines de celui du bureau et je contrôle les accès à distance. Je restaure réellement une sauvegarde et je fais les trois correctifs les plus urgents.',
+            "Je teste vos sauvegardes, j'audite vos réseaux et vos accès et je fais les correctifs les plus urgents.",
         },
       ],
     },
@@ -182,7 +182,7 @@ const fr = {
         icon: 'tabler:route',
         title: 'Projets sur mesure',
         paragraphs: [
-          'Pour les projets plus grands, je fais un diagnostic, un plan, puis l\'implantation. Le prix est établi pour chaque étape du projet, après la découverte gratuite. Votre projet <a href="/subventions">pourrait être admissible à des subventions</a>.',
+          'Pour les projets plus grands, je fais un diagnostic, un plan, puis l\'implantation et la formation. Le prix est établi pour chaque étape du projet, après la découverte gratuite. Votre projet <a href="/subventions">pourrait être admissible à des subventions</a>.',
         ],
       },
       {
@@ -190,7 +190,7 @@ const fr = {
         icon: 'tabler:sparkles',
         title: 'IA en sécurité',
         paragraphs: [
-          "Vous utilisez l'IA sans exposer votre entreprise. Je protège vos données contre la perte et contre les accès non autorisés, et les données de vos clients contre les fuites. Je bâtis aussi des applications complètes, avec leur banc de test, à l'aide de l'IA. <a href=\"https://catena.run\">Catena</a> en est l'exemple public.",
+          "Utilisez l'IA sans exposer votre entreprise ou vos clients. Je protège vos données contre la perte et contre les accès non autorisés, et les données de vos clients contre les fuites. Je bâtis aussi des applications complètes, avec leur banc de test, à l'aide de l'IA. <a href=\"https://catena.run\">Catena</a> en est l'exemple public.",
         ],
       },
       {
@@ -208,12 +208,12 @@ const fr = {
       id: 'exemples',
       title: "Exemples d'automatisations réalisées",
       items: [
-        "Les données d'un document papier, d'un tableur ou d'un logiciel sont entrées automatiquement dans un autre logiciel.",
-        'Des instruments connectés collectent les données automatiquement et les rassemblent dans un tableau de bord intuitif.',
-        'Un système surveille et contrôle automatiquement le climat ou une machine.',
-        "Je connecte des fichiers et des bases de données auparavant isolés en silo pour les rendre accessibles et pour augmenter la vitesse, la justesse et l'efficacité des procédés.",
-        'Les sauvegardes, les mises à jour et les déploiements se font automatiquement et de façon sécuritaire.',
-        "J'anonymise les données, je sépare les étapes et je gère les accès pour améliorer l'efficacité grâce à l'IA sans risquer la perte ou le vol de données.",
+        "Transférer les données d'un document papier, d'un tableur ou d'un logiciel vers un autre sans intervention humaine.",
+        'Collecter et rassembler des mesures dans un tableau de bord intuitif automatiquement grâce à des instruments connectés.',
+        'Surveiller et contrôler automatiquement le climat ou une machine avec visibilité à distance.',
+        "Connecter des fichiers, des logiciels et des bases de données précédemment isolés pour les rendre accessibles et augmenter la vitesse, la justesse et l'efficacité des procédés.",
+        'Automatiser et valider les sauvegardes, les mises à jour et les déploiements.',
+        "Anonymiser et pseudonymiser les données avant de les utiliser avec l'IA ou un autre système externe sans risquer la perte ou le vol de données.",
       ],
     },
     faq: {
@@ -236,7 +236,7 @@ const fr = {
         {
           id: 'faq-lieu',
           title: 'Travaillez-vous sur place ou à distance?',
-          paragraphs: ['Je travaille sur place et à distance.'],
+          paragraphs: ['Je travaille principalement à distance et me déplace lorsque la nature du travail le demande.'],
         },
         {
           id: 'faq-subvention',

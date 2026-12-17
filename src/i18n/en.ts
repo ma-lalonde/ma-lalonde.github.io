@@ -61,21 +61,21 @@ const en: Strings = {
       items: [
         {
           icon: 'tabler:building-factory',
-          title: 'My own bean-to-bar chocolate factory',
+          title: 'My bean-to-bar chocolate factory',
           description:
-            'I founded and ran Chocolat Infini from 2024 to 2026. I modified every machine to control it remotely, I won back 3 to 5 hours a week on roasting and I eliminated badly tempered batches. Chocolat Infini won gold medals at the Craft Chocolat Challenge 2025.',
+            'I founded and ran Chocolat Infini from 2024 to 2026. I added remote control to every machine and, by instrumenting the workshop, won back more than 10 person-hours and more than a day of machine time every week. Chocolat Infini won gold medals at the Craft Chocolat Challenge 2025, after less than a year in operation.',
         },
         {
           icon: 'tabler:plant-2',
-          title: 'A production greenhouse',
+          title: 'Mushroom production',
           description:
-            'For West Coast Fungi, I designed and deployed a system that measures, controls and monitors the humidity and CO2 of a mushroom greenhouse.',
+            'For West Coast Fungi, I designed and deployed a system that measures, monitors and controls the humidity and CO2 of a mushroom greenhouse.',
         },
         {
           icon: 'tabler:cpu',
           title: 'Robotics and instrumentation',
           description:
-            'I have been building robotic systems since 2015. I designed autonomous drones, custom electronics and firmware, and I worked on a magnetometer whose sensor line is in orbit.',
+            'I have been building robotic systems since 2015. I designed autonomous drones, custom electronics and firmware, and I worked on a quantum magnetometer and the program that took it to orbit.',
         },
       ],
       more: 'Read the articles',
@@ -84,71 +84,68 @@ const en: Strings = {
       id: 'i-support-you-at-every-step',
       title: 'From the diagnostic to a self-sufficient team',
       subtitle:
-        'Many firms stop at the plan. I stay until your team runs the system on its own, with no commission from any vendor.',
+        'Many firms stop at the plan or at the office. I stay until your team runs the system on its own on the shop floor, with no commission from any vendor.',
       items: [
         {
           icon: 'tabler:message-circle',
-          title: 'Discovery and written feedback',
-          description:
-            'Discovery and written feedback are free. Tell me about your production and your day-to-day, and I will tell you what I can help with.',
+          title: 'Free discovery and feedback',
+          description: 'Tell me about your production and your day-to-day, and I will tell you what I can help with.',
         },
         {
           icon: 'tabler:zoom-check',
           title: 'Diagnostic and measurements',
-          description:
-            'I measure what really happens before proposing anything. Then I tell you what is worth doing and what it takes.',
+          description: 'I measure your processes to find where you could get the best return on investment.',
         },
         {
           icon: 'tabler:clipboard-list',
           title: 'Plan',
-          description: 'I write a specification and a test plan in plain language.',
+          description: 'I write a specification and a test plan in plain language that we review together.',
         },
         {
           icon: 'tabler:tool',
           title: 'Implementation',
-          description: 'I implement the system step by step. I test it and you approve it.',
+          description: 'I implement the system step by step. I test it; you approve it.',
         },
         {
           icon: 'tabler:school',
           title: 'Training',
-          description: 'Your team learns to use and maintain the system, and I provide the documentation.',
+          description: 'I teach your team to use the system and give it the documentation to keep it running.',
         },
         {
           icon: 'tabler:lifebuoy',
           title: 'Self-sufficiency and support',
-          description: 'Your team takes over. If you want, I do the updates, backups and fixes.',
+          description: 'Your team takes over. I am available for updates, backups and fixes.',
         },
       ],
     },
     pilots: {
       id: 'pilot-projects',
-      title: 'Where to start? A pilot project',
+      title: "Let's start gently with a pilot project",
       subtitle:
-        'A pilot project is a small fixed-price project that covers one machine or one process and gives a measurable result. Here are a few examples.',
+        'A pilot project is a small fixed-price project that covers one machine or one process and gives a measurable result. Here are a few examples:',
       items: [
         {
           icon: 'tabler:chart-bar',
           title: 'Where does machine time go?',
           description:
-            'I connect one to three machines to see whether they are running, waiting or stopped, and the operator notes the reason for each stop. After a few weeks, I put numbers on the three biggest time losses.',
+            'I connect one to three machines to see when they are running, waiting or stopped, and why. After a few weeks, I put numbers on the three biggest time losses.',
         },
         {
           icon: 'tabler:temperature',
-          title: 'Temperature and humidity under watch',
+          title: 'Temperature and humidity monitoring',
           description:
             'I measure the temperature and humidity of your cold rooms, fridges and production rooms continuously. You get alerts on your phone and records an inspector can read.',
         },
         {
           icon: 'tabler:file-text',
-          title: 'A paper form made digital',
+          title: 'A paper form that goes digital',
           description:
             'You fill in a batch, inspection or traceability sheet on a tablet, and you can search and export it.',
         },
         {
           icon: 'tabler:shield-check',
-          title: 'Backups and security checked',
-          description:
-            'I check the connected devices, separate the machine network from the office network and check the remote access. I restore a backup for real and do the three most urgent fixes.',
+          title: 'Backup and security check',
+          description: 'I test your backups, audit your networks and access, and do the most urgent fixes.',
         },
       ],
     },
@@ -181,7 +178,7 @@ const en: Strings = {
         icon: 'tabler:route',
         title: 'Custom projects',
         paragraphs: [
-          'For larger projects, I do a diagnostic, a plan, then the implementation. The price is set for each stage of the project, after the free discovery. Your project <a href="/en/grants">may qualify for grants</a>.',
+          'For larger projects, I do a diagnostic, a plan, then the implementation and the training. The price is set for each stage of the project, after the free discovery. Your project <a href="/en/grants">may qualify for grants</a>.',
         ],
       },
       {
@@ -189,7 +186,7 @@ const en: Strings = {
         icon: 'tabler:sparkles',
         title: 'AI, safely',
         paragraphs: [
-          'You use AI without exposing your business. I protect your data from loss and from unauthorized access, and your customers\' data from leaking. I also build full applications, with their test bench, using AI. <a href="https://catena.run">Catena</a> is the public example.',
+          'Use AI without exposing your business or your customers. I protect your data from loss and from unauthorized access, and your customers\' data from leaking. I also build full applications, with their test bench, using AI. <a href="https://catena.run">Catena</a> is the public example.',
         ],
       },
       {
@@ -207,12 +204,12 @@ const en: Strings = {
       id: 'examples',
       title: 'Examples of automations delivered',
       items: [
-        'Data from a paper document, a spreadsheet or one piece of software is entered automatically into another.',
-        'Connected instruments collect data automatically and gather it in an intuitive dashboard.',
-        'A system monitors and controls a climate or a machine automatically.',
-        'I connect files and databases previously isolated in silos, to make them accessible and to increase the speed, accuracy and efficiency of processes.',
-        'Backups, updates and deployments run automatically and securely.',
-        'I anonymize data, separate steps and manage access to improve efficiency with AI without risking the loss or theft of data.',
+        'Transfer data from a paper document, a spreadsheet or one piece of software to another with no human input.',
+        'Collect measurements with connected instruments and gather them automatically in an intuitive dashboard.',
+        'Monitor and control a climate or a machine automatically, with remote visibility.',
+        'Connect files, software and databases previously isolated, to make them accessible and increase the speed, accuracy and efficiency of processes.',
+        'Automate and validate backups, updates and deployments.',
+        'Anonymize and pseudonymize data before using it with AI or another external system, without risking the loss or theft of data.',
       ],
     },
     faq: {
@@ -235,7 +232,7 @@ const en: Strings = {
         {
           id: 'faq-location',
           title: 'Do you work on site or remotely?',
-          paragraphs: ['I work both on site and remotely.'],
+          paragraphs: ['I work mostly remotely and travel when the work calls for it.'],
         },
         {
           id: 'faq-grant',
