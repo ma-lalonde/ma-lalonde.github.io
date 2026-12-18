@@ -34,7 +34,7 @@ const recent = (await getArticleCards(lang)).slice(0, 3);
     photo={{ src: photo, alt: SITE.name }}
   />
   <CheckList id={home.situations.id} title={home.situations.title} items={home.situations.items} />
-  <Features2 id={home.proof.id} title={home.proof.title} items={home.proof.items} columns={3}>
+  <Features2 id={home.proof.id} title={home.proof.title} items={home.proof.items} columns={2}>
     <p class="mt-10 text-center">
       <a
         href={articlesIndexPath(lang)}
