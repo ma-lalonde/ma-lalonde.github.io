@@ -1,4 +1,4 @@
-This bilingual website is primarily in French. In case of difference between the content of each language, French has priority oover English.
+This bilingual website is primarily in French. In case of difference between the content of each language, French has priority over English.
 
 # Agent instructions
 
@@ -7,6 +7,11 @@ output). README.md says how to run, build, add an article and deploy.
 
 ## Do
 
+- Write French first, in Quebec French, and translate the English from it, never the other way.
+- Use Quebec terms: "soumission" for a quote ("devis" means specifications here), "courriel", "infolettre", "fin de
+  semaine". Check a doubtful word or rule in the OQLF's Banque de dépannage linguistique.
+- Follow Quebec typography: a space before ":", none before "?", "!" or ";", amounts as "150 $" and French
+  quotation marks « » in French text.
 - Put every visible text outside the Markdown pages in `src/i18n/fr.ts` and `src/i18n/en.ts`, and keep both files in
   step. Articles and the privacy policy live in `src/content/` in both languages.
 - Give every new page a French and an English address in `src/i18n/locale-map.ts`; keep existing addresses and heading

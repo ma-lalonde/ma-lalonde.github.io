@@ -37,7 +37,7 @@ const en: Strings = {
     name: 'Marc-Antoine Lalonde, B. Eng.',
     headline: 'Measure your production. Automate what is worth it.',
     subtitle:
-      'I work with small food processors and manufacturers, from the diagnostic until your team runs things on its own.',
+      'I give small food processors and manufacturers the same access to technology tools that the big players have, by guiding them from the diagnostic to self-sufficiency.',
     keywords: ['Measurement and instrumentation', 'Automation', 'Training', 'Data security'],
     actions: [
       { text: 'Tell me about your production', href: '/en/contact' },
@@ -57,25 +57,19 @@ const en: Strings = {
     },
     proof: {
       id: 'what-i-have-done',
-      title: 'What I have done',
+      title: 'My experience',
       items: [
         {
           icon: 'tabler:building-factory',
-          title: 'My bean-to-bar chocolate factory',
+          title: 'I automated my own factory',
           description:
-            'I founded and ran Chocolat Infini from 2024 to 2026. I added remote control to every machine and, by instrumenting the workshop, won back more than 10 person-hours and more than a day of machine time every week. Chocolat Infini won gold medals at the Craft Chocolat Challenge 2025, after less than a year in operation.',
-        },
-        {
-          icon: 'tabler:plant-2',
-          title: 'Mushroom production',
-          description:
-            'For West Coast Fungi, I designed and deployed a system that measures, monitors and controls the humidity and CO2 of a mushroom greenhouse.',
+            'From 2024 to 2026, I made bean-to-bar chocolate on my own at Chocolat Infini. I won back more than 10 hours a week through automated steps, errors avoided and management work eliminated. My bars won gold medals at the Craft Chocolat Challenge 2025, less than a year after opening.',
         },
         {
           icon: 'tabler:cpu',
-          title: 'Robotics and instrumentation',
+          title: 'Integrating systems since 2015',
           description:
-            'I have been building robotic systems since 2015. I designed autonomous drones, custom electronics and firmware, and I worked on a quantum magnetometer and the program that took it to orbit.',
+            'I have been building robotic systems since 2015. I designed autonomous drones, custom electronics and firmware, automated greenhouse climate control, and worked on a quantum magnetometer and the program that took it to orbit.',
         },
       ],
       more: 'Read the articles',
@@ -89,17 +83,20 @@ const en: Strings = {
         {
           icon: 'tabler:message-circle',
           title: 'Free discovery and feedback',
-          description: 'Tell me about your production and your day-to-day, and I will tell you what I can help with.',
+          description:
+            'Tell me about your production and your day-to-day in a 20-minute call, and I will tell you what I can help with.',
         },
         {
           icon: 'tabler:zoom-check',
           title: 'Diagnostic and measurements',
-          description: 'I measure your processes to find where you could get the best return on investment.',
+          description:
+            'I look at where each of your processes stands: is it protected, measured, connected, automated? Then I measure where you would get the best return on investment.',
         },
         {
           icon: 'tabler:clipboard-list',
           title: 'Plan',
-          description: 'I write a specification and a test plan in plain language that we review together.',
+          description:
+            'For each process, I propose the next step, starting from the software you have. I write a specification and a test plan in plain language that we review together.',
         },
         {
           icon: 'tabler:tool',
@@ -120,32 +117,33 @@ const en: Strings = {
     },
     pilots: {
       id: 'pilot-projects',
-      title: "Let's start gently with a pilot project",
+      title: 'Pilot project',
       subtitle:
-        'A pilot project is a small fixed-price project that covers one machine or one process and gives a measurable result. Here are a few examples:',
+        'A pilot project covers one machine or one process and gives a measurable result. Its scope stays small so its cost does too.',
       items: [
         {
+          icon: 'tabler:shield-check',
+          title: 'Protect: backup and security check',
+          description:
+            'I test your backups, audit your networks and access, and do the most urgent fixes. If you use AI, I check that it does not expose your data or that of your customers.',
+        },
+        {
           icon: 'tabler:chart-bar',
-          title: 'Where does machine time go?',
+          title: 'Measure: where does machine time go?',
           description:
             'I connect one to three machines to see when they are running, waiting or stopped, and why. After a few weeks, I put numbers on the three biggest time losses.',
         },
         {
           icon: 'tabler:temperature',
-          title: 'Temperature and humidity monitoring',
+          title: 'Measure: temperature and humidity',
           description:
             'I measure the temperature and humidity of your cold rooms, fridges and production rooms continuously. You get alerts on your phone and records an inspector can read.',
         },
         {
           icon: 'tabler:file-text',
-          title: 'A paper form that goes digital',
+          title: 'Connect: a paper form that goes digital',
           description:
             'You fill in a batch, inspection or traceability sheet on a tablet, and you can search and export it.',
-        },
-        {
-          icon: 'tabler:shield-check',
-          title: 'Backup and security check',
-          description: 'I test your backups, audit your networks and access, and do the most urgent fixes.',
         },
       ],
     },
@@ -161,16 +159,16 @@ const en: Strings = {
   offers: {
     title: 'Offers',
     description:
-      'Marc-Antoine Lalonde offers small projects at $150/h, custom projects, AI deployed safely and maintenance to small businesses. This page gives automation examples and answers frequently asked questions.',
+      'Marc-Antoine Lalonde offers small food processors and manufacturers pay-as-you-go projects at $150/h, custom projects and maintenance. This page gives automation examples and answers frequently asked questions.',
     intro:
-      'Everything starts with a free discovery meeting and written feedback. Then you choose what fits the size of your project.',
+      'Everything starts with a 20-minute discovery call and written feedback. Both are free. Then you choose what fits the size of your project.',
     offers: [
       {
         id: 'a-la-carte',
         icon: 'tabler:clock-hour-4',
         title: 'Pay as you go',
         paragraphs: [
-          'For small projects, I charge $150 an hour, in 30-minute increments. You pay for what is done, with no quote.',
+          'For small projects or when the scope is uncertain, I charge $150 an hour, in 30-minute increments. You pay for what is done, with no quote.',
         ],
       },
       {
@@ -178,15 +176,7 @@ const en: Strings = {
         icon: 'tabler:route',
         title: 'Custom projects',
         paragraphs: [
-          'For larger projects, I do a diagnostic, a plan, then the implementation and the training. The price is set for each stage of the project, after the free discovery. Your project <a href="/en/grants">may qualify for grants</a>.',
-        ],
-      },
-      {
-        id: 'ai',
-        icon: 'tabler:sparkles',
-        title: 'AI, safely',
-        paragraphs: [
-          'Use AI without exposing your business or your customers. I protect your data from loss and from unauthorized access, and your customers\' data from leaking. I also build full applications, with their test bench, using AI. <a href="https://catena.run">Catena</a> is the public example.',
+          'For larger projects, I do a diagnostic, a plan, then the implementation and the training. The price is set for each phase of the project, after the free discovery. Your project <a href="/en/grants">may qualify for grants</a>.',
         ],
       },
       {
@@ -225,7 +215,7 @@ const en: Strings = {
           id: 'faq-neutral',
           title: 'Are you neutral?',
           paragraphs: [
-            'I receive no commission from software vendors.',
+            'I receive no commission from software vendors. My goal is to find the best solution for you.',
             'I also develop the <a href="https://catena.run">Catena</a> platform, which simplifies deploying and maintaining self-hosted applications.',
           ],
         },
@@ -235,10 +225,24 @@ const en: Strings = {
           paragraphs: ['I work mostly remotely and travel when the work calls for it.'],
         },
         {
+          id: 'faq-limits',
+          title: 'What do you not do?',
+          paragraphs: [
+            'I do not work inside electrical panels, do the work reserved to engineers, or bring machine safety up to code. For that work, I work with the electrician, engineer or specialist you choose, or I recommend one.',
+          ],
+        },
+        {
+          id: 'faq-after',
+          title: 'What happens if you are no longer available?',
+          paragraphs: [
+            'Your team is trained, the documentation is handed over and everything is yours: the code, the data and the access. Someone else can pick up the system where I left it.',
+          ],
+        },
+        {
           id: 'faq-grant',
           title: 'Is my project eligible for a grant?',
           paragraphs: [
-            'Your project may be eligible. The <a href="/en/grants">grant selector</a> shows you the programs that could target your project.',
+            'Your project may be eligible. The <a href="/en/grants">grant selector</a> shows you the programs that could target your project. To know for sure, <a href="/en/contact">contact me</a>!',
           ],
         },
       ],
@@ -247,9 +251,9 @@ const en: Strings = {
 
   contact: {
     title: 'Contact',
-    description: 'Tell me about your business: book a 30-minute discovery call or write to me.',
+    description: 'Tell me about your business: book a 20-minute discovery call or write to me.',
     intro:
-      "Tell me about your business. Pick a time that works for you for a 30-minute discovery call, and we'll talk about what you want to accomplish. You can also write to me at the address further down this page. I reply within 2 business days.",
+      "Tell me about your business. Pick a time that works for you for a 20-minute discovery call, and we'll talk about what you want to accomplish. You can also write to me at the address further down this page. I reply within 2 business days.",
     meeting: {
       text: 'Schedule a meeting',
       href: 'https://nextcloud.ma-lalonde.dev/apps/calendar/appointment/KYDBfebmYHg7',

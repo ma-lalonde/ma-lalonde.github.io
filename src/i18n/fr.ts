@@ -35,7 +35,7 @@ const fr = {
     name: 'Marc-Antoine Lalonde, B. Ing.',
     headline: 'Mesurez votre production. Automatisez ce qui en vaut la peine.',
     subtitle:
-      "J'accompagne les petits transformateurs alimentaires et manufacturiers, du diagnostic jusqu'à ce que votre équipe soit autonome.",
+      "Je donne aux petites entreprises transformatrices et manufacturières le même accès aux outils technologiques que les grands joueurs possèdent, en les accompagnant du diagnostic à l'autonomie.",
     keywords: ['Mesure et instrumentation', 'Automatisation', 'Formation', 'Sécurité des données'],
     actions: [
       { text: 'Parlez-moi de votre production', href: '/contact' },
@@ -55,25 +55,19 @@ const fr = {
     },
     proof: {
       id: 'ce-que-j-ai-deja-fait',
-      title: "Ce que j'ai déjà fait",
+      title: 'Mon expérience',
       items: [
         {
           icon: 'tabler:building-factory',
-          title: 'Ma fabrique de chocolat bean-to-bar',
+          title: "J'ai automatisé ma propre fabrique",
           description:
-            "J'ai fondé et fait rouler Chocolat Infini de 2024 à 2026. J'ai ajouté le contrôle à distance à chaque machine, ai récupéré plus de 10 heures de temps-homme et plus d'une journée de temps-machine par semaine en instrumentant l'atelier. Chocolat Infini a remporté des médailles d'or au Craft Chocolat Challenge 2025, après moins d'un an en opération.",
-        },
-        {
-          icon: 'tabler:plant-2',
-          title: 'Une production de champignons',
-          description:
-            "Pour West Coast Fungi, j'ai conçu et déployé un système qui mesure, surveille et contrôle l'humidité et le CO2 d'une serre de champignons.",
+            "De 2024 à 2026, j'ai fabriqué seul du chocolat bean-to-bar chez Chocolat Infini. J'ai récupéré plus de 10 heures par semaine en étapes automatisées, en erreurs évitées et en gestion éliminée. Mes tablettes ont remporté des médailles d'or au Craft Chocolat Challenge 2025, moins d'un an après l'ouverture.",
         },
         {
           icon: 'tabler:cpu',
-          title: 'Robotique et instrumentation',
+          title: 'Intégrateur de systèmes depuis 2015',
           description:
-            "Je construis des systèmes robotisés depuis 2015. J'ai conçu des drones autonomes, des cartes électroniques et des microprogrammes sur mesure, et j'ai travaillé sur un magnétomètre quantique et son programme qui l'ont mené en orbite.",
+            "Je construis des systèmes robotisés depuis 2015. J'ai conçu des drones autonomes, des cartes électroniques et des microprogrammes sur mesure, automatisé le contrôle du climat en serre, et j'ai travaillé sur un magnétomètre quantique et son programme qui l'ont mené en orbite.",
         },
       ],
       more: 'Lire les articles',
@@ -88,18 +82,19 @@ const fr = {
           icon: 'tabler:message-circle',
           title: 'Découverte et rétroaction gratuites',
           description:
-            'Parlez-moi de votre production et de votre quotidien, et je vous indique avec quoi je peux vous aider.',
+            "Parlez-moi de votre production et de votre quotidien lors d'un appel de 20 minutes, et je vous indique avec quoi je peux vous aider.",
         },
         {
           icon: 'tabler:zoom-check',
           title: 'Diagnostic et mesures',
           description:
-            'Je mesure vos processus pour déterminer où vous pourriez obtenir les meilleurs retours sur investissement.',
+            'Je regarde où en est chacun de vos processus : est-il protégé, mesuré, connecté, automatisé? Je mesure ensuite où vous obtiendriez le meilleur retour sur investissement.',
         },
         {
           icon: 'tabler:clipboard-list',
           title: 'Plan',
-          description: 'Je rédige une spécification et un plan de test en langage clair que nous révisons ensemble.',
+          description:
+            'Pour chaque processus, je propose la prochaine étape en partant des logiciels que vous avez. Je rédige une spécification et un plan de test en langage clair que nous révisons ensemble.',
         },
         {
           icon: 'tabler:tool',
@@ -122,33 +117,33 @@ const fr = {
     },
     pilots: {
       id: 'projets-pilotes',
-      title: 'Commençons en douceur par un projet pilote',
+      title: 'Projet pilote',
       subtitle:
-        'Un projet pilote est un petit projet à prix fixe qui porte sur une machine ou un procédé et qui donne un résultat mesurable. Voici quelques exemples:',
+        'Un projet pilote porte sur une machine ou un procédé et donne un résultat mesurable. Sa portée reste petite pour que son coût le reste aussi.',
       items: [
         {
+          icon: 'tabler:shield-check',
+          title: 'Protéger : vérification des sauvegardes et de la sécurité',
+          description:
+            "Je teste vos sauvegardes, j'audite vos réseaux et vos accès et je fais les correctifs les plus urgents. Si vous utilisez l'IA, je vérifie qu'elle n'expose pas vos données ni celles de vos clients.",
+        },
+        {
           icon: 'tabler:chart-bar',
-          title: 'Où va le temps machine?',
+          title: 'Mesurer : où va le temps machine?',
           description:
             'Je branche une à trois machines pour savoir quand elles sont en marche, en attente ou arrêtées, et pourquoi. Après quelques semaines, je chiffre les trois plus grandes pertes de temps.',
         },
         {
           icon: 'tabler:temperature',
-          title: "Surveillance de la température et de l'humidité",
+          title: "Mesurer : la température et l'humidité",
           description:
             "Je mesure en continu la température et l'humidité de vos chambres froides, de vos réfrigérateurs et de vos salles de production. Vous recevez des alertes sur votre téléphone et des registres qu'un inspecteur peut lire.",
         },
         {
           icon: 'tabler:file-text',
-          title: 'Un formulaire papier qui devient numérique',
+          title: 'Connecter : un formulaire papier qui devient numérique',
           description:
             "Vous remplissez sur tablette une feuille de lot, d'inspection ou de traçabilité, et vous pouvez la chercher et l'exporter.",
-        },
-        {
-          icon: 'tabler:shield-check',
-          title: 'Vérification des sauvegardes et de la sécurité',
-          description:
-            "Je teste vos sauvegardes, j'audite vos réseaux et vos accès et je fais les correctifs les plus urgents.",
         },
       ],
     },
@@ -165,16 +160,16 @@ const fr = {
   offers: {
     title: 'Offres',
     description:
-      "Marc-Antoine Lalonde propose aux PME des petits projets à la carte à 150 $/h, des projets sur mesure, de l'IA en sécurité et de la maintenance. Cette page donne des exemples d'automatisations et répond aux questions fréquentes.",
+      "Marc-Antoine Lalonde propose aux petits transformateurs et manufacturiers des projets à la carte à 150 $/h, des projets sur mesure et de la maintenance. Cette page donne des exemples d'automatisations et répond aux questions fréquentes.",
     intro:
-      'Tout commence par une rencontre découverte et une rétroaction écrite. Les deux sont gratuites. Ensuite, vous choisissez ce qui convient à la taille de votre projet.',
+      'Tout commence par un appel découverte de 20 minutes et une rétroaction écrite. Les deux sont gratuits. Ensuite, vous choisissez ce qui convient à la taille de votre projet.',
     offers: [
       {
         id: 'a-la-carte',
         icon: 'tabler:clock-hour-4',
         title: 'À la carte',
         paragraphs: [
-          "Pour les petits projets, je facture 150 $ l'heure, par tranches de 30 minutes. Vous payez ce qui est fait, sans soumission.",
+          "Pour les petits projets ou lorsque la portée est incertaine, je facture 150 $ l'heure, par tranches de 30 minutes. Vous payez ce qui est fait, sans soumission.",
         ],
       },
       {
@@ -182,15 +177,7 @@ const fr = {
         icon: 'tabler:route',
         title: 'Projets sur mesure',
         paragraphs: [
-          'Pour les projets plus grands, je fais un diagnostic, un plan, puis l\'implantation et la formation. Le prix est établi pour chaque étape du projet, après la découverte gratuite. Votre projet <a href="/subventions">pourrait être admissible à des subventions</a>.',
-        ],
-      },
-      {
-        id: 'ia',
-        icon: 'tabler:sparkles',
-        title: 'IA en sécurité',
-        paragraphs: [
-          "Utilisez l'IA sans exposer votre entreprise ou vos clients. Je protège vos données contre la perte et contre les accès non autorisés, et les données de vos clients contre les fuites. Je bâtis aussi des applications complètes, avec leur banc de test, à l'aide de l'IA. <a href=\"https://catena.run\">Catena</a> en est l'exemple public.",
+          'Pour les projets plus grands, je fais un diagnostic, un plan, puis l\'implantation et la formation. Le prix est établi pour chaque phase du projet, après la découverte gratuite. Votre projet <a href="/subventions">pourrait être admissible à des subventions</a>.',
         ],
       },
       {
@@ -229,20 +216,29 @@ const fr = {
           id: 'faq-neutre',
           title: 'Êtes-vous neutre?',
           paragraphs: [
-            'Je ne reçois aucune commission des fournisseurs de logiciels.',
+            "Je ne reçois aucune commission de fournisseurs de logiciels. Mon objectif, c'est de trouver la meilleure solution pour vous.",
             'Je développe aussi la plateforme <a href="https://catena.run">Catena</a>, qui simplifie le déploiement et la maintenance d\'applications auto-hébergées.',
           ],
         },
         {
-          id: 'faq-lieu',
-          title: 'Travaillez-vous sur place ou à distance?',
-          paragraphs: ['Je travaille principalement à distance et me déplace lorsque la nature du travail le demande.'],
+          id: 'faq-limites',
+          title: "Qu'est-ce que vous ne faites pas?",
+          paragraphs: [
+            "Je ne fais pas de travaux dans les panneaux électriques, ni les travaux réservés aux ingénieurs, ni la mise en conformité de la sécurité des machines. Pour ces travaux, je travaille avec l'électricien, l'ingénieur ou le spécialiste que vous choisissez, ou je vous en recommande un.",
+          ],
+        },
+        {
+          id: 'faq-apres',
+          title: "Qu'arrive-t-il si vous n'êtes plus disponible?",
+          paragraphs: [
+            "Votre équipe est formée, la documentation vous est remise et tout vous appartient : le code, les données et les accès. Une autre personne peut reprendre le système là où je l'ai laissé.",
+          ],
         },
         {
           id: 'faq-subvention',
           title: 'Mon projet est-il admissible à une subvention?',
           paragraphs: [
-            'Votre projet est peut-être admissible. Le <a href="/subventions">sélecteur de subventions</a> vous montre les programmes qui pourraient viser votre projet.',
+            'Votre projet est peut-être admissible. Le <a href="/subventions">sélecteur de subventions</a> vous montre les programmes qui pourraient viser votre projet. Pour en avoir le coeur net, <a href="/contact">contactez-moi</a>!',
           ],
         },
       ],
@@ -251,9 +247,9 @@ const fr = {
 
   contact: {
     title: 'Contact',
-    description: 'Parlez-moi de votre entreprise : réservez un appel de découverte de 30 minutes ou écrivez-moi.',
+    description: 'Parlez-moi de votre entreprise : réservez un appel de découverte de 20 minutes ou écrivez-moi.',
     intro:
-      "Parlez-moi de votre entreprise. Choisissez un moment qui vous convient pour un appel de découverte de 30 minutes, et on discutera de ce que vous voulez accomplir. Vous pouvez aussi m'écrire à l'adresse plus bas sur cette page. Je réponds en 48 h ouvrables.",
+      "Parlez-moi de votre entreprise. Choisissez un moment qui vous convient pour un appel de découverte de 20 minutes, et on discutera de ce que vous voulez accomplir. Vous pouvez aussi m'écrire à l'adresse plus bas sur cette page. Je réponds en 48 h ouvrables.",
     meeting: {
       text: 'Planifier une rencontre',
       href: 'https://nextcloud.ma-lalonde.dev/apps/calendar/appointment/KYDBfebmYHg7',
