@@ -63,7 +63,7 @@ const en: Strings = {
           icon: 'tabler:building-factory',
           title: 'I automated my own factory',
           description:
-            'From 2024 to 2026, I made bean-to-bar chocolate on my own at Chocolat Infini. I won back more than 10 hours a week through automated steps, errors avoided and management work eliminated. My bars won gold medals at the Craft Chocolat Challenge 2025, less than a year after opening.',
+            'From 2024 to 2026, I made bean-to-bar chocolate via my business Chocolat Infini. I won back more than 10 hours a week through automated steps, errors avoided and management work eliminated. My bars won gold medals at the Craft Chocolat Challenge 2025, less than a year after opening.',
         },
         {
           icon: 'tabler:cpu',

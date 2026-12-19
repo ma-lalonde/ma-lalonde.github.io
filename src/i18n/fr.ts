@@ -61,7 +61,7 @@ const fr = {
           icon: 'tabler:building-factory',
           title: "J'ai automatisé ma propre fabrique",
           description:
-            "De 2024 à 2026, j'ai fabriqué seul du chocolat bean-to-bar chez Chocolat Infini. J'ai récupéré plus de 10 heures par semaine en étapes automatisées, en erreurs évitées et en gestion éliminée. Mes tablettes ont remporté des médailles d'or au Craft Chocolat Challenge 2025, moins d'un an après l'ouverture.",
+            "De 2024 à 2026, j'ai fabriqué du chocolat bean-to-bar via mon entreprise Chocolat Infini. J'ai récupéré plus de 10 heures par semaine en étapes automatisées, en erreurs évitées et en gestion éliminée. Mes tablettes ont remporté des médailles d'or au Craft Chocolat Challenge 2025, moins d'un an après l'ouverture.",
         },
         {
           icon: 'tabler:cpu',
