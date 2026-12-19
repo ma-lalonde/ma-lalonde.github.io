@@ -41,7 +41,8 @@ Requires Node 22.12 or later.
 
 ## Add an article
 
-1. Copy `templates/etude-de-cas.md` to `src/content/articles/fr/<slug>.md` and write the English article in
+1. Copy a template to `src/content/articles/fr/<slug>.md` (`templates/etude-de-cas.md` for a client mandate,
+   `templates/lecon.md` for a lesson learned) and write the English article in
    `src/content/articles/en/<slug>.md`, with the same slug. Set `tag`, `date` and `image` (or `icon`) in the
    frontmatter.
 2. Add `'/articles/<slug>': '/en/articles/<slug>'` to `frToEn` in `src/i18n/locale-map.ts`; the build fails without

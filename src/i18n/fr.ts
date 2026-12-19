@@ -61,7 +61,7 @@ const fr = {
           icon: 'tabler:building-factory',
           title: "J'ai automatisé ma propre fabrique",
           description:
-            "De 2024 à 2026, j'ai fabriqué seul du chocolat bean-to-bar chez Chocolat Infini. J'ai récupéré plus de 10 heures par semaine en étapes automatisées, en erreurs évitées et en gestion éliminée. Mes tablettes ont remporté des médailles d'or au Craft Chocolat Challenge 2025, moins d'un an après l'ouverture.",
+            "De 2024 à 2026, j'ai fabriqué du chocolat bean-to-bar via mon entreprise Chocolat Infini. J'ai récupéré plus de 10 heures par semaine en étapes automatisées, en erreurs évitées et en gestion éliminée. Mes tablettes ont remporté des médailles d'or au Craft Chocolat Challenge 2025, moins d'un an après l'ouverture.",
         },
         {
           icon: 'tabler:cpu',
@@ -195,12 +195,12 @@ const fr = {
       id: 'exemples',
       title: "Exemples d'automatisations réalisées",
       items: [
-        "Transférer les données d'un document papier, d'un tableur ou d'un logiciel vers un autre sans intervention humaine.",
-        'Collecter et rassembler des mesures dans un tableau de bord intuitif automatiquement grâce à des instruments connectés.',
-        'Surveiller et contrôler automatiquement le climat ou une machine avec visibilité à distance.',
-        "Connecter des fichiers, des logiciels et des bases de données précédemment isolés pour les rendre accessibles et augmenter la vitesse, la justesse et l'efficacité des procédés.",
-        'Automatiser et valider les sauvegardes, les mises à jour et les déploiements.',
-        "Anonymiser et pseudonymiser les données avant de les utiliser avec l'IA ou un autre système externe sans risquer la perte ou le vol de données.",
+        "Faire passer les commandes de la boutique en ligne jusqu'à la comptabilité et à l'inventaire, sans que personne ne les retape.",
+        "Prédire le moment où l'inventaire sera vide et aviser qu'il faut commander ou produire.",
+        "Voir d'un coup d'œil, sur un tableau de bord, des mesures prises en continu par des capteurs : température, humidité, état des machines.",
+        "Contrôler automatiquement une machine ou le climat d'une salle, comme une torréfaction en boucle fermée ou une serre de champignons, et les surveiller à distance.",
+        'Relier des fichiers et des logiciels qui ne se parlaient pas, pour que chacun travaille avec les mêmes chiffres à jour.',
+        "Faire les sauvegardes et les mises à jour automatiquement, et vérifier qu'on peut vraiment restaurer ses données.",
       ],
     },
     faq: {

@@ -63,7 +63,7 @@ const en: Strings = {
           icon: 'tabler:building-factory',
           title: 'I automated my own factory',
           description:
-            'From 2024 to 2026, I made bean-to-bar chocolate on my own at Chocolat Infini. I won back more than 10 hours a week through automated steps, errors avoided and management work eliminated. My bars won gold medals at the Craft Chocolat Challenge 2025, less than a year after opening.',
+            'From 2024 to 2026, I made bean-to-bar chocolate via my business Chocolat Infini. I won back more than 10 hours a week through automated steps, errors avoided and management work eliminated. My bars won gold medals at the Craft Chocolat Challenge 2025, less than a year after opening.',
         },
         {
           icon: 'tabler:cpu',
@@ -194,12 +194,12 @@ const en: Strings = {
       id: 'examples',
       title: 'Examples of automations delivered',
       items: [
-        'Transfer data from a paper document, a spreadsheet or one piece of software to another with no human input.',
-        'Collect measurements with connected instruments and gather them automatically in an intuitive dashboard.',
-        'Monitor and control a climate or a machine automatically, with remote visibility.',
-        'Connect files, software and databases previously isolated, to make them accessible and increase the speed, accuracy and efficiency of processes.',
-        'Automate and validate backups, updates and deployments.',
-        'Anonymize and pseudonymize data before using it with AI or another external system, without risking the loss or theft of data.',
+        'Carry orders from the online store to the accounting and the inventory, without anyone typing them again.',
+        'Predict when the inventory will run out and send a notice that it is time to order or produce.',
+        'See at a glance, on a dashboard, measurements taken continuously by sensors: temperature, humidity, machine status.',
+        'Control a machine or the climate of a room automatically, like closed-loop roasting or a mushroom greenhouse, and monitor them remotely.',
+        'Link files and software that did not talk to each other, so everyone works from the same up-to-date numbers.',
+        'Run backups and updates automatically, and check that the data can really be restored.',
       ],
     },
     faq: {
